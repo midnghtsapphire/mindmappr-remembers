@@ -11,3 +11,8 @@ All notable changes to this project are recorded here.
 - Decision traces stored as Meko artifacts, a plain-language "Why this answer?" view, and an audit report.
 - Web UI, HTTP API, sample notes, seed script, demo script, 12-run token benchmark and unit tests.
 - README, architecture notes, Library sources, and MIT license.
+
+## [1.0.1] - 2026-12-28
+
+### Added
+- Presentation for the hackathon submission: `docs/presentation/mindmappr-remembers-contextcon.pptx` and a PDF copy.
