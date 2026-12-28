@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindMappr Remembers</title>
+<style>
+  :root { --bg:#ffffff; --panel:#f4f7fb; --ink:#14213d; --muted:#4a5568; --line:#c9d3e0; --accent:#0b5cad; --accent-ink:#ffffff; --mem:#7a3e00; --ok:#0f6b3a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); font-size:17px; line-height:1.5; }
+  header { padding:18px 24px; border-bottom:2px solid var(--line); display:flex; flex-wrap:wrap; gap:12px; align-items:baseline; justify-content:space-between; }
+  h1 { margin:0; font-size:26px; }
+  header p { margin:0; color:var(--muted); }
+  main { display:grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap:18px; padding:18px 24px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  h2 { font-size:19px; margin:0 0 10px; }
+  label { display:block; font-weight:600; margin-bottom:6px; }
+  textarea, input[type=text] { width:100%; font:inherit; padding:10px; border:2px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  textarea:focus, input:focus, button:focus { outline:3px solid #f2b705; outline-offset:2px; }
+  button { font:inherit; font-weight:600; padding:9px 16px; border-radius:8px; border:2px solid var(--accent); background:var(--accent); color:var(--accent-ink); cursor:pointer; }
+  button.secondary { background:#fff; color:var(--accent); }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+  .answer { background:#fff; border-left:5px solid var(--accent); padding:10px 12px; border-radius:6px; margin-top:12px; white-space:pre-wrap; }
+  .meta { color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:999px; border:1px solid var(--line); background:#fff; font-size:14px; margin-right:6px; }
+  .mem { color:var(--mem); }
+  ul { padding-left:20px; margin:6px 0; }
+  li { margin:3px 0; }
+  pre { white-space:pre-wrap; background:#fff; border:1px solid var(--line); border-radius:6px; padding:10px; font-size:14px; max-height:420px; overflow:auto; }
+  table { border-collapse:collapse; width:100%; font-size:15px; background:#fff; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#e8eef6; }
+  .bar { height:14px; background:#dbe4f0; border-radius:7px; overflow:hidden; margin-top:4px; }
+  .bar > span { display:block; height:100%; background:var(--accent); }
+  .status { font-size:15px; }
+  .ok { color:var(--ok); font-weight:600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>MindMappr Remembers</h1>
+    <p>Ask your own notes. Three agents share one Meko datapack, so what one session learns, the next one knows.</p>
+  </div>
+  <div class="status" id="status">Connecting to Meko…</div>
+</header>
+<main>
+  <div>
+    <section aria-labelledby="ask-h">
+      <h2 id="ask-h">Ask</h2>
+      <label for="q">Your question</label>
+      <textarea id="q" rows="2" placeholder="For example: When is the compost bin turned?"></textarea>
+      <div class="row">
+        <button id="ask">Ask</button>
+        <button id="newsession" class="secondary">Start a new session</button>
+        <span class="meta" id="session"></span>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="why-h">
+      <h2 id="why-h">Why this answer?</h2>
+      <p class="meta">Plain-language explanation built from the decision trace stored in Meko.</p>
+      <pre id="why">Ask a question to see its explanation.</pre>
+    </section>
+
+    <section aria-labelledby="audit-h">
+      <h2 id="audit-h">Audit report</h2>
+      <div id="audit" class="meta">No decisions yet.</div>
+    </section>
+  </div>
+
+  <div>
+    <section aria-labelledby="note-h">
+      <h2 id="note-h">Add a note</h2>
+      <label for="nf">Note name</label>
+      <input type="text" id="nf" placeholder="garden-log.md">
+      <label for="nt" style="margin-top:8px">Note text (Markdown)</label>
+      <textarea id="nt" rows="4"></textarea>
+      <div class="row"><button id="addnote" class="secondary">Save note to Meko</button><span class="meta" id="notemsg"></span></div>
+    </section>
+
+    <section aria-labelledby="mem-h">
+      <h2 id="mem-h">Shared memory</h2>
+      <label for="mt">Remember this</label>
+      <input type="text" id="mt" placeholder="For example: Answer in short bullet points.">
+      <div class="row"><button id="addmem" class="secondary">Save memory</button></div>
+      <ul id="mems"></ul>
+    </section>
+
+    <section aria-labelledby="tok-h">
+      <h2 id="tok-h">Context tokens</h2>
+      <div id="tokens" class="meta">Ask a question to compare.</div>
+    </section>
+  </div>
+</main>
+<script>
+let sessionId = localStorage.getItem("mmr-session") || null;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+
+async function health() {
+  try {
+    const h = await api("/api/health");
+    $("status").innerHTML = `<span class="ok">Meko connected</span> · datapack ${esc(h.datapack)} · writer: ${esc(h.writer)}`;
+  } catch (e) {
+    $("status").textContent = "Meko not reachable: " + e.message;
+  }
+}
+
+function showSession() { $("session").textContent = sessionId ? "Session " + sessionId.slice(0, 8) : "New session starts with your first question"; }
+
+async function ask() {
+  const question = $("q").value.trim();
+  if (!question) return;
+  $("result").innerHTML = '<p class="meta">Searching shared memory and notes…</p>';
+  try {
+    const d = await api("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question, session_id: sessionId }) });
+    sessionId = d.session_id; localStorage.setItem("mmr-session", sessionId); showSession();
+    const steps = d.steps.map((s) => `<li><span class="tag">${esc(s.agent)}</span>${esc(s.action)}: ${esc(s.found)}</li>`).join("");
+    const learned = d.learned.length ? `<p class="meta">Saved for next time: ${d.learned.map((l) => esc(l.text)).join("; ")}</p>` : "";
+    $("result").innerHTML = `<div class="answer">${esc(d.answer)}</div><ul>${steps}</ul>${learned}<p class="meta">Decision ${esc(d.decision_id.slice(0, 8))} · ${d.latency_ms} ms${d.reused_memory ? " · reused a saved answer" : ""}</p>`;
+    const ex = await api("/api/traces/" + d.decision_id);
+    $("why").textContent = ex.plain_explanation + (ex.artifact ? `\nTrace artifact in Meko: ${ex.artifact.content_hash.slice(0, 16)} (read from ${ex.trace_read_from})` : "");
+    const t = d.tokens;
+    const pct = t.baseline_stuff_everything ? Math.round((t.context_sent_to_writer / t.baseline_stuff_everything) * 100) : 0;
+    $("tokens").innerHTML = `<div>Sent to the writer: <b>${t.context_sent_to_writer}</b> tokens</div><div class="bar"><span style="width:${Math.min(100, pct)}%"></span></div><div style="margin-top:6px">Stuffing every note, memory and earlier turn: <b>${t.baseline_stuff_everything}</b> tokens</div>`;
+    $("q").value = "";
+    loadMemories(); loadAudit();
+  } catch (e) {
+    $("result").innerHTML = `<p>Could not answer: ${esc(e.message)}</p>`;
+  }
+}
+
+async function loadMemories() {
+  try {
+    const d = await api("/api/memory");
+    $("mems").innerHTML = d.memories.slice(0, 30).map((m) => `<li class="mem">${esc(m.text)} <span class="meta">(${esc(m.agent_id || "")})</span></li>`).join("") || '<li class="meta">No memories yet.</li>';
+  } catch (e) { $("mems").innerHTML = `<li>${esc(e.message)}</li>`; }
+}
+
+async function loadAudit() {
+  try {
+    const a = await api("/api/audit");
+    if (!a.decisions) { $("audit").textContent = "No decisions yet."; return; }
+    const rows = a.rows.map((r) => `<tr><td>${esc(r.question)}</td><td>${r.answered ? "yes" : "no"}</td><td>${esc(r.sources.join(", "))}</td><td>${r.memories_reused}</td><td>${r.context_tokens} / ${r.baseline_tokens}</td><td>${esc(r.meko_calls.join(", "))}</td></tr>`).join("");
+    $("audit").innerHTML = `<p>${a.decisions} decisions · ${a.answered} answered · ${a.decisions_that_reused_memory} reused memory · context tokens ${a.context_tokens_sent_total} vs baseline ${a.baseline_tokens_total}${a.reduction_pct !== null ? ` (${a.reduction_pct}% less)` : ""}</p><table><thead><tr><th>Question</th><th>Answered</th><th>Sources</th><th>Memories</th><th>Tokens sent / baseline</th><th>Meko calls</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } catch (e) { $("audit").textContent = e.message; }
+}
+
+$("ask").onclick = ask;
+$("q").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+$("newsession").onclick = () => { sessionId = null; localStorage.removeItem("mmr-session"); showSession(); $("result").innerHTML = '<p class="meta">New session. Shared memory and notes carry over.</p>'; };
+$("addnote").onclick = async () => {
+  try {
+    const r = await api("/api/notes", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ filename: $("nf").value || "note.md", text: $("nt").value }) });
+    $("notemsg").textContent = r.already_uploaded ? "Already in the knowledge base." : "Saved and indexed.";
+  } catch (e) { $("notemsg").textContent = e.message; }
+};
+$("addmem").onclick = async () => {
+  const text = $("mt").value.trim(); if (!text) return;
+  await api("/api/memory", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) });
+  $("mt").value = ""; loadMemories();
+};
+health(); showSession(); loadMemories(); loadAudit();
+</script>
+</body>
+</html>

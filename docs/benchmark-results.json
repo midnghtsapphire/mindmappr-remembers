@@ -1,0 +1,161 @@
+{
+  "summary": {
+    "generated_at": "2026-12-28T22:47:12.516Z",
+    "runs": 12,
+    "meko_context_tokens_total": 804,
+    "baseline_context_tokens_total": 10432,
+    "meko_context_tokens_per_question": 67,
+    "baseline_context_tokens_per_question": 869,
+    "reduction_pct": 92.3,
+    "quality_correct": 12,
+    "quality_scored": 12,
+    "repeats_answered_from_memory": 8,
+    "mean_latency_ms": 283
+  },
+  "rows": [
+    {
+      "run": 1,
+      "session": "bench-session-a",
+      "question": "When is the compost bin turned?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 70,
+      "baseline_context_tokens": 696,
+      "latency_ms": 415,
+      "meko_calls": 4
+    },
+    {
+      "run": 2,
+      "session": "bench-session-a",
+      "question": "What nozzle temperature does the printer use?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 87,
+      "baseline_context_tokens": 730,
+      "latency_ms": 274,
+      "meko_calls": 4
+    },
+    {
+      "run": 3,
+      "session": "bench-session-a",
+      "question": "When are the dogs fed breakfast?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 94,
+      "baseline_context_tokens": 776,
+      "latency_ms": 290,
+      "meko_calls": 4
+    },
+    {
+      "run": 4,
+      "session": "bench-session-a",
+      "question": "How often is the furnace filter changed?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 70,
+      "baseline_context_tokens": 805,
+      "latency_ms": 274,
+      "meko_calls": 4
+    },
+    {
+      "run": 5,
+      "session": "bench-session-a",
+      "question": "When were the tomatoes transplanted?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": false,
+      "meko_context_tokens": 47,
+      "baseline_context_tokens": 866,
+      "latency_ms": 289,
+      "meko_calls": 5
+    },
+    {
+      "run": 6,
+      "session": "bench-session-a",
+      "question": "How often are gutters cleaned?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": false,
+      "meko_context_tokens": 30,
+      "baseline_context_tokens": 917,
+      "latency_ms": 287,
+      "meko_calls": 5
+    },
+    {
+      "run": 7,
+      "session": "bench-session-a",
+      "question": "What does the birdhouse camera idea use?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": false,
+      "meko_context_tokens": 55,
+      "baseline_context_tokens": 1024,
+      "latency_ms": 267,
+      "meko_calls": 5
+    },
+    {
+      "run": 8,
+      "session": "bench-session-a",
+      "question": "What am I currently reading?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": false,
+      "meko_context_tokens": 30,
+      "baseline_context_tokens": 1072,
+      "latency_ms": 237,
+      "meko_calls": 5
+    },
+    {
+      "run": 9,
+      "session": "bench-session-b",
+      "question": "When is the compost bin turned?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 70,
+      "baseline_context_tokens": 829,
+      "latency_ms": 274,
+      "meko_calls": 4
+    },
+    {
+      "run": 10,
+      "session": "bench-session-b",
+      "question": "When are the dogs fed breakfast?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 94,
+      "baseline_context_tokens": 875,
+      "latency_ms": 252,
+      "meko_calls": 4
+    },
+    {
+      "run": 11,
+      "session": "bench-session-b",
+      "question": "How often is the furnace filter changed?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 70,
+      "baseline_context_tokens": 904,
+      "latency_ms": 285,
+      "meko_calls": 4
+    },
+    {
+      "run": 12,
+      "session": "bench-session-b",
+      "question": "What nozzle temperature does the printer use?",
+      "answered": true,
+      "correct": true,
+      "reused_memory": true,
+      "meko_context_tokens": 87,
+      "baseline_context_tokens": 938,
+      "latency_ms": 250,
+      "meko_calls": 4
+    }
+  ]
+}

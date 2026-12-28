@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this project are recorded here.
+
+## [1.0.0] - 2026-12-28
+
+### Added
+- MindMappr Remembers: a notes assistant with three agents (notes-librarian, memory-keeper, answer-writer) that share one Meko datapack over MCP.
+- Answers from notes in the Meko knowledge base, with citations, and reuse of answers saved in shared memory by earlier sessions.
+- "Remember that ..." saves preferences and corrections to shared memory; duplicate memories are skipped.
+- Decision traces stored as Meko artifacts, a plain-language "Why this answer?" view, and an audit report.
+- Web UI, HTTP API, sample notes, seed script, demo script, 12-run token benchmark and unit tests.
+- README, architecture notes, Library sources, and MIT license.

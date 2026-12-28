@@ -1,0 +1,16 @@
+{
+  "name": "mindmappr-remembers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MindMappr Remembers: a notes assistant whose agents share memory, knowledge and decision traces on Meko.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "seed": "node scripts/seed.mjs",
+    "demo": "node scripts/demo.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "test": "node --test tests/agents.test.mjs"
+  },
+  "license": "MIT"
+}
