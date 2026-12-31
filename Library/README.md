@@ -12,3 +12,7 @@ Source material this repository relies on. Linked, not copied.
 ## Sample notes
 
 The notes in `sample-notes/` are fictional demo notes written for this project.
+- HackerEarth / YugabyteDB, ContextCon landing page, rechecked 2026-12-30: https://www.hackerearth.com/lp/challenges/contextcon. Recorded demo must be under 5 minutes; submissions close January 17, 2027, 9:30 AM Pacific Time.
+- Piper text-to-speech, https://github.com/OHF-Voice/piper1-gpl, with the LJ Speech English voice used for the demo narration (2026-12-30).
+- GitHub Docs, "Configuring a publishing source for your GitHub Pages site", https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site (2026-12-30).
+- Recorded demo interactions: `docs/demo/recorded.json`, captured 2026-12-30 from a separate local Meko datapack containing the fictional sample notes.

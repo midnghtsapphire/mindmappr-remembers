@@ -1,0 +1,4291 @@
+{
+  "recorded_at": "2026-12-31T04:50:17.195Z",
+  "source": "Recorded from MindMappr Remembers running on local open-source Meko 1.20261215.0 with fictional sample notes.",
+  "notes": [
+    {
+      "filename": "dog-care.md",
+      "text": "# Dog care\n\n## Walks\nThe dogs get a long walk at 7 am and a shorter walk after dinner.\n\n## Food\nBreakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle.\n\n## Grooming\nNails are trimmed on the first Saturday of each month.\n"
+    },
+    {
+      "filename": "garden-log.md",
+      "text": "# Garden log\n\n## Watering\nThe raised beds are watered every morning at 6:30 before the sun gets strong.\nThe drip line on the north bed was replaced on March 14 after a leak.\n\n## Compost\nThe compost bin is turned every Sunday evening.\nKitchen scraps go into the compost, but no meat, dairy or oily food.\n\n## Planting\nTomatoes were transplanted on April 20 and need staking once they reach 30 cm.\nBasil is planted next to the tomatoes because it keeps aphids away.\n"
+    },
+    {
+      "filename": "home-maintenance.md",
+      "text": "# Home maintenance\n\n## Filters\nThe furnace filter is changed every three months, next due in January.\n\n## Gutters\nGutters are cleaned twice a year, in late spring and late autumn.\n\n## Smoke alarms\nSmoke alarm batteries are tested on the first day of each month.\n"
+    },
+    {
+      "filename": "project-ideas.md",
+      "text": "# Project ideas\n\n## Birdhouse sensors\nThe birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery.\n\n## Notes app\nThe notes app should answer questions from saved notes and cite the note each answer came from.\nA correction made once should be remembered in later sessions.\n\n## Market stall\nThe weekend market stall sells seedlings starting the first Saturday in May.\n"
+    },
+    {
+      "filename": "reading-list.md",
+      "text": "# Reading list\n\n## Currently reading\nCurrently reading a field guide to backyard birds of Colorado.\n\n## Finished\nFinished a book on composting in small spaces in February.\n\n## Next\nNext on the list is a guide to drip irrigation repair.\n"
+    },
+    {
+      "filename": "workshop-notes.md",
+      "text": "# Workshop notes\n\n## Soldering station\nThe soldering iron is set to 350 C for lead-free solder.\nAlways switch on the fume extractor before soldering.\n\n## 3D printer\nThe printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.\nLevel the bed after every ten prints.\n\n## Safety\nSafety glasses are required at the bench whenever cutting or soldering.\n"
+    }
+  ],
+  "entries": [
+    {
+      "question": "When are the dogs walked?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "5f124d2a-41cd-428a-8ba6-36f244abc9d0",
+          "at": "2026-12-31T04:50:09.976Z",
+          "question": "When are the dogs walked?",
+          "answer": "The dogs get a long walk at 7 am and a shorter walk after dinner. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Walks",
+                "score": 0.9978520423099588,
+                "excerpt": "The dogs get a long walk at 7 am and a shorter walk after dinner."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "48f268c6-a801-4dd8-b3b8-e999de4bb479",
+              "text": "Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 268,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 62,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 29,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact 094622fb9f1b"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 25,
+            "baseline_stuff_everything": 1092,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 412,
+          "artifact": {
+            "content_hash": "094622fb9f1b218b26312e9a986168af6b96d7b0da9cf9e493c225af5d03122d",
+            "filename": "trace-5f124d2a-41cd-428a-8ba6-36f244abc9d0.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "5f124d2a-41cd-428a-8ba6-36f244abc9d0",
+          "at": "2026-12-31T04:50:09.976Z",
+          "session_id": "public-demo-session-a",
+          "question": "When are the dogs walked?",
+          "answer": "The dogs get a long walk at 7 am and a shorter walk after dinner. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Walks",
+                "score": 0.9978520423099588,
+                "excerpt": "The dogs get a long walk at 7 am and a shorter walk after dinner."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "48f268c6-a801-4dd8-b3b8-e999de4bb479",
+              "text": "Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 268,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 62,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 29,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 25,
+            "baseline_stuff_everything": 1092,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 412,
+          "artifact": {
+            "content_hash": "094622fb9f1b218b26312e9a986168af6b96d7b0da9cf9e493c225af5d03122d",
+            "filename": "trace-5f124d2a-41cd-428a-8ba6-36f244abc9d0.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are the dogs walked?\nAnswer: The dogs get a long walk at 7 am and a shorter walk after dinner. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] dog-care / Dog care > Walks (relevance 1.00)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner. (by answer-writer)\n\nContext sent to the writer: about 25 tokens. Stuffing every note, memory and earlier turn would have sent about 1092.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "d519da51-6a13-4811-872f-a5d4c0b7d876",
+          "at": "2026-12-31T04:50:10.236Z",
+          "question": "When are the dogs walked?",
+          "answer": "The dogs get a long walk at 7 am and a shorter walk after dinner. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "2 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Walks",
+                "score": 0.9806302982195422,
+                "excerpt": "The dogs get a long walk at 7 am and a shorter walk after dinner."
+              },
+              {
+                "ref": "N2",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.5288463371437565,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner.",
+                "score": 0.5829985404410856,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 209,
+              "ok": true,
+              "summary": "2 note passages, 0 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 29,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 8,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 18,
+              "ok": true,
+              "summary": "artifact 14c53e5c8e2d"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 98,
+            "baseline_stuff_everything": 1092,
+            "meko_reported": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 15000
+            }
+          },
+          "latency_ms": 252,
+          "artifact": {
+            "content_hash": "14c53e5c8e2dd83904a4e0cb069db6feb65cc9caa8ae2aa5bc67bc755762eead",
+            "filename": "trace-d519da51-6a13-4811-872f-a5d4c0b7d876.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "d519da51-6a13-4811-872f-a5d4c0b7d876",
+          "at": "2026-12-31T04:50:10.236Z",
+          "session_id": "public-demo-session-b",
+          "question": "When are the dogs walked?",
+          "answer": "The dogs get a long walk at 7 am and a shorter walk after dinner. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "2 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Walks",
+                "score": 0.9806302982195422,
+                "excerpt": "The dogs get a long walk at 7 am and a shorter walk after dinner."
+              },
+              {
+                "ref": "N2",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.5288463371437565,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner.",
+                "score": 0.5829985404410856,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 209,
+              "ok": true,
+              "summary": "2 note passages, 0 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 29,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 8,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 98,
+            "baseline_stuff_everything": 1092,
+            "meko_reported": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 15000
+            }
+          },
+          "latency_ms": 252,
+          "artifact": {
+            "content_hash": "14c53e5c8e2dd83904a4e0cb069db6feb65cc9caa8ae2aa5bc67bc755762eead",
+            "filename": "trace-d519da51-6a13-4811-872f-a5d4c0b7d876.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are the dogs walked?\nAnswer: The dogs get a long walk at 7 am and a shorter walk after dinner. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 2 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: When are the dogs walked? A: The dogs get a long walk at 7 am and a shorter walk after dinner. (saved by answer-writer, score 0.58)\n\nNote passages retrieved:\n- [N1] dog-care / Dog care > Walks (relevance 0.98)\n- [N2] dog-care / Dog care > Food (relevance 0.53)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 98 tokens. Stuffing every note, memory and earlier turn would have sent about 1092.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "When is the compost bin turned?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "30c35666-608b-4eb1-bad1-0640d76a1568",
+          "at": "2026-12-31T04:50:10.509Z",
+          "question": "When is the compost bin turned?",
+          "answer": "The compost bin is turned every Sunday evening. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Compost",
+                "score": 0.6763669922834551,
+                "excerpt": "The compost bin is turned every Sunday evening.\nKitchen scraps go into the compost, but no meat, dairy or oily food."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "179b074b-3be5-4801-b333-dcb2acd4ad13",
+              "text": "Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 205,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 23,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 13,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "artifact c2bc119986e7"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 40,
+            "baseline_stuff_everything": 1135,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 252,
+          "artifact": {
+            "content_hash": "c2bc119986e71355024c6ddd7c9ccb975d9d7d088ea44a8ba7ccda769f9d72cb",
+            "filename": "trace-30c35666-608b-4eb1-bad1-0640d76a1568.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "30c35666-608b-4eb1-bad1-0640d76a1568",
+          "at": "2026-12-31T04:50:10.509Z",
+          "session_id": "public-demo-session-a",
+          "question": "When is the compost bin turned?",
+          "answer": "The compost bin is turned every Sunday evening. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Compost",
+                "score": 0.6763669922834551,
+                "excerpt": "The compost bin is turned every Sunday evening.\nKitchen scraps go into the compost, but no meat, dairy or oily food."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "179b074b-3be5-4801-b333-dcb2acd4ad13",
+              "text": "Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 205,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 23,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 13,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 40,
+            "baseline_stuff_everything": 1135,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 252,
+          "artifact": {
+            "content_hash": "c2bc119986e71355024c6ddd7c9ccb975d9d7d088ea44a8ba7ccda769f9d72cb",
+            "filename": "trace-30c35666-608b-4eb1-bad1-0640d76a1568.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When is the compost bin turned?\nAnswer: The compost bin is turned every Sunday evening. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] garden-log / Garden log > Compost (relevance 0.68)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening. (by answer-writer)\n\nContext sent to the writer: about 40 tokens. Stuffing every note, memory and earlier turn would have sent about 1135.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "fe170499-2f05-461b-b90a-0d69431880df",
+          "at": "2026-12-31T04:50:10.756Z",
+          "question": "When is the compost bin turned?",
+          "answer": "The compost bin is turned every Sunday evening. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Compost",
+                "score": 0.39734155442671465,
+                "excerpt": "The compost bin is turned every Sunday evening.\nKitchen scraps go into the compost, but no meat, dairy or oily food."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening.",
+                "score": 0.8208007157232237,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 211,
+              "ok": true,
+              "summary": "1 note passages, 1 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 19,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact 01210c243790"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 70,
+            "baseline_stuff_everything": 1135,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 800
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15800
+            }
+          },
+          "latency_ms": 242,
+          "artifact": {
+            "content_hash": "01210c243790697e3625502481871ba88af41a083e296b8c1f5b8bdf7a4c8ebd",
+            "filename": "trace-fe170499-2f05-461b-b90a-0d69431880df.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "fe170499-2f05-461b-b90a-0d69431880df",
+          "at": "2026-12-31T04:50:10.756Z",
+          "session_id": "public-demo-session-b",
+          "question": "When is the compost bin turned?",
+          "answer": "The compost bin is turned every Sunday evening. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Compost",
+                "score": 0.39734155442671465,
+                "excerpt": "The compost bin is turned every Sunday evening.\nKitchen scraps go into the compost, but no meat, dairy or oily food."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening.",
+                "score": 0.8208007157232237,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 211,
+              "ok": true,
+              "summary": "1 note passages, 1 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 19,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 70,
+            "baseline_stuff_everything": 1135,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 800
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15800
+            }
+          },
+          "latency_ms": 242,
+          "artifact": {
+            "content_hash": "01210c243790697e3625502481871ba88af41a083e296b8c1f5b8bdf7a4c8ebd",
+            "filename": "trace-fe170499-2f05-461b-b90a-0d69431880df.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When is the compost bin turned?\nAnswer: The compost bin is turned every Sunday evening. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: When is the compost bin turned? A: The compost bin is turned every Sunday evening. (saved by answer-writer, score 0.82)\n\nNote passages retrieved:\n- [N1] garden-log / Garden log > Compost (relevance 0.40)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 70 tokens. Stuffing every note, memory and earlier turn would have sent about 1135.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "What nozzle temperature does the printer use?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "b0979b0b-6252-4cf9-afac-f24abfeda1ca",
+          "at": "2026-12-31T04:50:11.033Z",
+          "question": "What nozzle temperature does the printer use?",
+          "answer": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "workshop-notes / Workshop notes > 3D printer",
+                "score": 0.9654927232749774,
+                "excerpt": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.\nLevel the bed after every ten prints."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "b6f6cc80-012d-42c2-a0ad-b8c96cd51b96",
+              "text": "Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 195,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 36,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 25,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 1,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact e6a6410bfeca"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 44,
+            "baseline_stuff_everything": 1203,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 272,
+          "artifact": {
+            "content_hash": "e6a6410bfecac0c5cc238d6d1737faed3687e1395d6d36e8bc0a8e8620322e6f",
+            "filename": "trace-b0979b0b-6252-4cf9-afac-f24abfeda1ca.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "b0979b0b-6252-4cf9-afac-f24abfeda1ca",
+          "at": "2026-12-31T04:50:11.033Z",
+          "session_id": "public-demo-session-a",
+          "question": "What nozzle temperature does the printer use?",
+          "answer": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "workshop-notes / Workshop notes > 3D printer",
+                "score": 0.9654927232749774,
+                "excerpt": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.\nLevel the bed after every ten prints."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "b6f6cc80-012d-42c2-a0ad-b8c96cd51b96",
+              "text": "Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 195,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 36,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 25,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 1,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 44,
+            "baseline_stuff_everything": 1203,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 272,
+          "artifact": {
+            "content_hash": "e6a6410bfecac0c5cc238d6d1737faed3687e1395d6d36e8bc0a8e8620322e6f",
+            "filename": "trace-b0979b0b-6252-4cf9-afac-f24abfeda1ca.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: What nozzle temperature does the printer use?\nAnswer: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] workshop-notes / Workshop notes > 3D printer (relevance 0.97)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. (by answer-writer)\n\nContext sent to the writer: about 44 tokens. Stuffing every note, memory and earlier turn would have sent about 1203.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "06d33c97-fc21-4744-a2b2-1251943361f5",
+          "at": "2026-12-31T04:50:11.315Z",
+          "question": "What nozzle temperature does the printer use?",
+          "answer": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "workshop-notes / Workshop notes > 3D printer",
+                "score": 0.987085977693173,
+                "excerpt": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.\nLevel the bed after every ten prints."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.",
+                "score": 0.7758066218383484,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 225,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 25,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 24,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact 52d11f4ff511"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 87,
+            "baseline_stuff_everything": 1203,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 278,
+          "artifact": {
+            "content_hash": "52d11f4ff5112ae28fff01b719f2ca96bfb4f3e907c322f0fd7901725e2b685b",
+            "filename": "trace-06d33c97-fc21-4744-a2b2-1251943361f5.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "06d33c97-fc21-4744-a2b2-1251943361f5",
+          "at": "2026-12-31T04:50:11.315Z",
+          "session_id": "public-demo-session-b",
+          "question": "What nozzle temperature does the printer use?",
+          "answer": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "workshop-notes / Workshop notes > 3D printer",
+                "score": 0.987085977693173,
+                "excerpt": "The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.\nLevel the bed after every ten prints."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C.",
+                "score": 0.7758066218383484,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 225,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 25,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 24,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 87,
+            "baseline_stuff_everything": 1203,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 278,
+          "artifact": {
+            "content_hash": "52d11f4ff5112ae28fff01b719f2ca96bfb4f3e907c322f0fd7901725e2b685b",
+            "filename": "trace-06d33c97-fc21-4744-a2b2-1251943361f5.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: What nozzle temperature does the printer use?\nAnswer: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: What nozzle temperature does the printer use? A: The printer uses PLA at a nozzle temperature of 205 C and a bed temperature of 60 C. (saved by answer-writer, score 0.78)\n\nNote passages retrieved:\n- [N1] workshop-notes / Workshop notes > 3D printer (relevance 0.99)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 87 tokens. Stuffing every note, memory and earlier turn would have sent about 1203.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "When are the dogs fed breakfast?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "793c6560-5b0a-4035-9918-e3d5db6bcb9c",
+          "at": "2026-12-31T04:50:11.680Z",
+          "question": "When are the dogs fed breakfast?",
+          "answer": "Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.9946741488875048,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "e9412fd5-8f2e-405f-a68c-72bdc7a6257d",
+              "text": "Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 262,
+              "ok": true,
+              "summary": "1 note passages, 2 memories, 2 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 26,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 45,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact 2792735d1bf0"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 39,
+            "baseline_stuff_everything": 1283,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 400,
+                "tokens_saved": 600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15600
+            }
+          },
+          "latency_ms": 359,
+          "artifact": {
+            "content_hash": "2792735d1bf0125928bacd9c51580d2151c35549dbb967fc778a8caf29f90ef5",
+            "filename": "trace-793c6560-5b0a-4035-9918-e3d5db6bcb9c.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "793c6560-5b0a-4035-9918-e3d5db6bcb9c",
+          "at": "2026-12-31T04:50:11.680Z",
+          "session_id": "public-demo-session-a",
+          "question": "When are the dogs fed breakfast?",
+          "answer": "Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.9946741488875048,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "e9412fd5-8f2e-405f-a68c-72bdc7a6257d",
+              "text": "Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 262,
+              "ok": true,
+              "summary": "1 note passages, 2 memories, 2 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 26,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 45,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 39,
+            "baseline_stuff_everything": 1283,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 400,
+                "tokens_saved": 600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15600
+            }
+          },
+          "latency_ms": 359,
+          "artifact": {
+            "content_hash": "2792735d1bf0125928bacd9c51580d2151c35549dbb967fc778a8caf29f90ef5",
+            "filename": "trace-793c6560-5b0a-4035-9918-e3d5db6bcb9c.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are the dogs fed breakfast?\nAnswer: Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] dog-care / Dog care > Food (relevance 0.99)\n\nWhy this answer: Picked the 2 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle. (by answer-writer)\n\nContext sent to the writer: about 39 tokens. Stuffing every note, memory and earlier turn would have sent about 1283.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "ef58fdb4-fb9c-424b-8843-2506efd6dec3",
+          "at": "2026-12-31T04:50:11.983Z",
+          "question": "When are the dogs fed breakfast?",
+          "answer": "Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.9997138383700167,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "e9412fd5-8f2e-405f-a68c-72bdc7a6257d",
+              "text": "Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 234,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 32,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 12,
+              "ok": true,
+              "summary": "artifact bf3a8775cac6"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 39,
+            "baseline_stuff_everything": 1283,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 296,
+          "artifact": {
+            "content_hash": "bf3a8775cac65c91a6c32fb276675a3c5f29e9e39cb5b0eb44b06a9d5d07e21c",
+            "filename": "trace-ef58fdb4-fb9c-424b-8843-2506efd6dec3.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "ef58fdb4-fb9c-424b-8843-2506efd6dec3",
+          "at": "2026-12-31T04:50:11.983Z",
+          "session_id": "public-demo-session-b",
+          "question": "When are the dogs fed breakfast?",
+          "answer": "Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "dog-care / Dog care > Food",
+                "score": 0.9997138383700167,
+                "excerpt": "Breakfast is served at 7:45 am and dinner at 5:30 pm.\nThe vet recommended half a cup of kibble per meal for the beagle."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "e9412fd5-8f2e-405f-a68c-72bdc7a6257d",
+              "text": "Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 234,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 32,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 39,
+            "baseline_stuff_everything": 1283,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 296,
+          "artifact": {
+            "content_hash": "bf3a8775cac65c91a6c32fb276675a3c5f29e9e39cb5b0eb44b06a9d5d07e21c",
+            "filename": "trace-ef58fdb4-fb9c-424b-8843-2506efd6dec3.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are the dogs fed breakfast?\nAnswer: Breakfast is served at 7:45 am and dinner at 5:30 pm. [N1] The vet recommended half a cup of kibble per meal for the beagle. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] dog-care / Dog care > Food (relevance 1.00)\n\nWhy this answer: Picked the 2 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When are the dogs fed breakfast? A: Breakfast is served at 7:45 am and dinner at 5:30 pm. The vet recommended half a cup of kibble per meal for the beagle. (by answer-writer)\n\nContext sent to the writer: about 39 tokens. Stuffing every note, memory and earlier turn would have sent about 1283.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "How often is the furnace filter changed?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "48eb5d8d-de79-47ab-87d7-7ef19e6237b2",
+          "at": "2026-12-31T04:50:12.218Z",
+          "question": "How often is the furnace filter changed?",
+          "answer": "The furnace filter is changed every three months, next due in January. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Filters",
+                "score": 0.9997083097481299,
+                "excerpt": "The furnace filter is changed every three months, next due in January."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "bba4cfef-3399-4513-bd6e-7adb33dd3322",
+              "text": "Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 168,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 22,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 14,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact 52ad2038c2bc"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 31,
+            "baseline_stuff_everything": 1343,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 218,
+          "artifact": {
+            "content_hash": "52ad2038c2bc35c0b71b00aeeea09303324e3e32095b16f4e8b4d7bdd9bae2f1",
+            "filename": "trace-48eb5d8d-de79-47ab-87d7-7ef19e6237b2.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "48eb5d8d-de79-47ab-87d7-7ef19e6237b2",
+          "at": "2026-12-31T04:50:12.218Z",
+          "session_id": "public-demo-session-a",
+          "question": "How often is the furnace filter changed?",
+          "answer": "The furnace filter is changed every three months, next due in January. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Filters",
+                "score": 0.9997083097481299,
+                "excerpt": "The furnace filter is changed every three months, next due in January."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "bba4cfef-3399-4513-bd6e-7adb33dd3322",
+              "text": "Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 168,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 22,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 14,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 31,
+            "baseline_stuff_everything": 1343,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 218,
+          "artifact": {
+            "content_hash": "52ad2038c2bc35c0b71b00aeeea09303324e3e32095b16f4e8b4d7bdd9bae2f1",
+            "filename": "trace-48eb5d8d-de79-47ab-87d7-7ef19e6237b2.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: How often is the furnace filter changed?\nAnswer: The furnace filter is changed every three months, next due in January. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] home-maintenance / Home maintenance > Filters (relevance 1.00)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January. (by answer-writer)\n\nContext sent to the writer: about 31 tokens. Stuffing every note, memory and earlier turn would have sent about 1343.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "ba716e5f-5359-4258-ae38-4be6c8e64b75",
+          "at": "2026-12-31T04:50:12.620Z",
+          "question": "How often is the furnace filter changed?",
+          "answer": "The furnace filter is changed every three months, next due in January. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Filters",
+                "score": 0.9673178001588388,
+                "excerpt": "The furnace filter is changed every three months, next due in January."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January.",
+                "score": 0.7825250535225169,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 352,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 24,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 10,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 11,
+              "ok": true,
+              "summary": "artifact 1bd707cc6777"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 70,
+            "baseline_stuff_everything": 1343,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 398,
+          "artifact": {
+            "content_hash": "1bd707cc6777b410e0f72087e1b8bfc170578c54e442258bf613c9ede93c64a6",
+            "filename": "trace-ba716e5f-5359-4258-ae38-4be6c8e64b75.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "ba716e5f-5359-4258-ae38-4be6c8e64b75",
+          "at": "2026-12-31T04:50:12.620Z",
+          "session_id": "public-demo-session-b",
+          "question": "How often is the furnace filter changed?",
+          "answer": "The furnace filter is changed every three months, next due in January. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Filters",
+                "score": 0.9673178001588388,
+                "excerpt": "The furnace filter is changed every three months, next due in January."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January.",
+                "score": 0.7825250535225169,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 352,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 24,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 10,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 70,
+            "baseline_stuff_everything": 1343,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 398,
+          "artifact": {
+            "content_hash": "1bd707cc6777b410e0f72087e1b8bfc170578c54e442258bf613c9ede93c64a6",
+            "filename": "trace-ba716e5f-5359-4258-ae38-4be6c8e64b75.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: How often is the furnace filter changed?\nAnswer: The furnace filter is changed every three months, next due in January. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: How often is the furnace filter changed? A: The furnace filter is changed every three months, next due in January. (saved by answer-writer, score 0.78)\n\nNote passages retrieved:\n- [N1] home-maintenance / Home maintenance > Filters (relevance 0.97)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 70 tokens. Stuffing every note, memory and earlier turn would have sent about 1343.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "When were the tomatoes transplanted?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "a2543c7d-d7d1-40d8-9838-985cb733dbb4",
+          "at": "2026-12-31T04:50:13.026Z",
+          "question": "When were the tomatoes transplanted?",
+          "answer": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Planting",
+                "score": 0.9997162440858721,
+                "excerpt": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.\nBasil is planted next to the tomatoes because it keeps aphids away."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "18e11779-8fa8-4e2c-8945-305b81f24df6",
+              "text": "Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 318,
+              "ok": true,
+              "summary": "1 note passages, 1 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 27,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 20,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 11,
+              "ok": true,
+              "summary": "artifact eb0d70bebc1d"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 47,
+            "baseline_stuff_everything": 1403,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 800
+              },
+              "tokens_saved": 16800
+            }
+          },
+          "latency_ms": 387,
+          "artifact": {
+            "content_hash": "eb0d70bebc1d813ab4cb41e5b7174d78a7cf5a710c9a946462fc1ba830b62bb6",
+            "filename": "trace-a2543c7d-d7d1-40d8-9838-985cb733dbb4.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "a2543c7d-d7d1-40d8-9838-985cb733dbb4",
+          "at": "2026-12-31T04:50:13.026Z",
+          "session_id": "public-demo-session-a",
+          "question": "When were the tomatoes transplanted?",
+          "answer": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Planting",
+                "score": 0.9997162440858721,
+                "excerpt": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.\nBasil is planted next to the tomatoes because it keeps aphids away."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "18e11779-8fa8-4e2c-8945-305b81f24df6",
+              "text": "Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 318,
+              "ok": true,
+              "summary": "1 note passages, 1 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 27,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 20,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 47,
+            "baseline_stuff_everything": 1403,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 800
+              },
+              "tokens_saved": 16800
+            }
+          },
+          "latency_ms": 387,
+          "artifact": {
+            "content_hash": "eb0d70bebc1d813ab4cb41e5b7174d78a7cf5a710c9a946462fc1ba830b62bb6",
+            "filename": "trace-a2543c7d-d7d1-40d8-9838-985cb733dbb4.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When were the tomatoes transplanted?\nAnswer: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] garden-log / Garden log > Planting (relevance 1.00)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. (by answer-writer)\n\nContext sent to the writer: about 47 tokens. Stuffing every note, memory and earlier turn would have sent about 1403.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "caab16d7-13b6-422a-82c5-bc1e5dec2d19",
+          "at": "2026-12-31T04:50:13.425Z",
+          "question": "When were the tomatoes transplanted?",
+          "answer": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Planting",
+                "score": 0.998030541872913,
+                "excerpt": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.\nBasil is planted next to the tomatoes because it keeps aphids away."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.",
+                "score": 0.6836445733859476,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 333,
+              "ok": true,
+              "summary": "1 note passages, 3 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 32,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 14,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "artifact 745522cda907"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 87,
+            "baseline_stuff_everything": 1403,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 600,
+                "tokens_saved": 400
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15400
+            }
+          },
+          "latency_ms": 381,
+          "artifact": {
+            "content_hash": "745522cda90763ac5ecf9bb17c3ede108963a732cd5b515dc1266d16325b639b",
+            "filename": "trace-caab16d7-13b6-422a-82c5-bc1e5dec2d19.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "caab16d7-13b6-422a-82c5-bc1e5dec2d19",
+          "at": "2026-12-31T04:50:13.425Z",
+          "session_id": "public-demo-session-b",
+          "question": "When were the tomatoes transplanted?",
+          "answer": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "garden-log / Garden log > Planting",
+                "score": 0.998030541872913,
+                "excerpt": "Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.\nBasil is planted next to the tomatoes because it keeps aphids away."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm.",
+                "score": 0.6836445733859476,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 333,
+              "ok": true,
+              "summary": "1 note passages, 3 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 32,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 14,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 87,
+            "baseline_stuff_everything": 1403,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 600,
+                "tokens_saved": 400
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15400
+            }
+          },
+          "latency_ms": 381,
+          "artifact": {
+            "content_hash": "745522cda90763ac5ecf9bb17c3ede108963a732cd5b515dc1266d16325b639b",
+            "filename": "trace-caab16d7-13b6-422a-82c5-bc1e5dec2d19.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When were the tomatoes transplanted?\nAnswer: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: When were the tomatoes transplanted? A: Tomatoes were transplanted on April 20 and need staking once they reach 30 cm. (saved by answer-writer, score 0.68)\n\nNote passages retrieved:\n- [N1] garden-log / Garden log > Planting (relevance 1.00)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 87 tokens. Stuffing every note, memory and earlier turn would have sent about 1403.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "How often are gutters cleaned?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "de9f45f6-fe1b-41fe-abfb-f448195ea9a8",
+          "at": "2026-12-31T04:50:13.747Z",
+          "question": "How often are gutters cleaned?",
+          "answer": "Gutters are cleaned twice a year, in late spring and late autumn. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Gutters",
+                "score": 0.9998826608133521,
+                "excerpt": "Gutters are cleaned twice a year, in late spring and late autumn."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "a1a7cbd4-0740-4298-9292-2b6fdaa969cb",
+              "text": "Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 256,
+              "ok": true,
+              "summary": "1 note passages, 4 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 18,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 22,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 4,
+              "ok": true,
+              "summary": "artifact 90b589a02dc3"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 30,
+            "baseline_stuff_everything": 1454,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 200
+              },
+              "tokens_saved": 16200
+            }
+          },
+          "latency_ms": 313,
+          "artifact": {
+            "content_hash": "90b589a02dc3b8b0f9f57a3a3593640cd9eeb03dbc5944d488b641fed9c32e89",
+            "filename": "trace-de9f45f6-fe1b-41fe-abfb-f448195ea9a8.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "de9f45f6-fe1b-41fe-abfb-f448195ea9a8",
+          "at": "2026-12-31T04:50:13.747Z",
+          "session_id": "public-demo-session-a",
+          "question": "How often are gutters cleaned?",
+          "answer": "Gutters are cleaned twice a year, in late spring and late autumn. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Gutters",
+                "score": 0.9998826608133521,
+                "excerpt": "Gutters are cleaned twice a year, in late spring and late autumn."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "a1a7cbd4-0740-4298-9292-2b6fdaa969cb",
+              "text": "Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 256,
+              "ok": true,
+              "summary": "1 note passages, 4 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 18,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 22,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 30,
+            "baseline_stuff_everything": 1454,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 200
+              },
+              "tokens_saved": 16200
+            }
+          },
+          "latency_ms": 313,
+          "artifact": {
+            "content_hash": "90b589a02dc3b8b0f9f57a3a3593640cd9eeb03dbc5944d488b641fed9c32e89",
+            "filename": "trace-de9f45f6-fe1b-41fe-abfb-f448195ea9a8.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: How often are gutters cleaned?\nAnswer: Gutters are cleaned twice a year, in late spring and late autumn. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] home-maintenance / Home maintenance > Gutters (relevance 1.00)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn. (by answer-writer)\n\nContext sent to the writer: about 30 tokens. Stuffing every note, memory and earlier turn would have sent about 1454.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "8f264028-5de6-4601-a78c-8d123ede410c",
+          "at": "2026-12-31T04:50:14.160Z",
+          "question": "How often are gutters cleaned?",
+          "answer": "Gutters are cleaned twice a year, in late spring and late autumn. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Gutters",
+                "score": 0.9998965762807176,
+                "excerpt": "Gutters are cleaned twice a year, in late spring and late autumn."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn.",
+                "score": 0.8173641820809213,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 364,
+              "ok": true,
+              "summary": "1 note passages, 5 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 37,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 18,
+              "ok": true,
+              "summary": "artifact 03f334e066ff"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 65,
+            "baseline_stuff_everything": 1454,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15000
+            }
+          },
+          "latency_ms": 407,
+          "artifact": {
+            "content_hash": "03f334e066ffde1149e132890bcd54ab51188ad5d00ad6f33988a29367f466c8",
+            "filename": "trace-8f264028-5de6-4601-a78c-8d123ede410c.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "8f264028-5de6-4601-a78c-8d123ede410c",
+          "at": "2026-12-31T04:50:14.160Z",
+          "session_id": "public-demo-session-b",
+          "question": "How often are gutters cleaned?",
+          "answer": "Gutters are cleaned twice a year, in late spring and late autumn. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Gutters",
+                "score": 0.9998965762807176,
+                "excerpt": "Gutters are cleaned twice a year, in late spring and late autumn."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn.",
+                "score": 0.8173641820809213,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 364,
+              "ok": true,
+              "summary": "1 note passages, 5 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 37,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 65,
+            "baseline_stuff_everything": 1454,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15000
+            }
+          },
+          "latency_ms": 407,
+          "artifact": {
+            "content_hash": "03f334e066ffde1149e132890bcd54ab51188ad5d00ad6f33988a29367f466c8",
+            "filename": "trace-8f264028-5de6-4601-a78c-8d123ede410c.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: How often are gutters cleaned?\nAnswer: Gutters are cleaned twice a year, in late spring and late autumn. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: How often are gutters cleaned? A: Gutters are cleaned twice a year, in late spring and late autumn. (saved by answer-writer, score 0.82)\n\nNote passages retrieved:\n- [N1] home-maintenance / Home maintenance > Gutters (relevance 1.00)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 65 tokens. Stuffing every note, memory and earlier turn would have sent about 1454.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "What does the birdhouse camera idea use?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "7e2fe186-92c1-4997-9b46-200b24577e9f",
+          "at": "2026-12-31T04:50:14.663Z",
+          "question": "What does the birdhouse camera idea use?",
+          "answer": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. [N1] Clips would be uploaded over Wi-Fi once a day to save battery. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9998925968859419,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "2d4af825-7a8d-4391-a781-4f956693405b",
+              "text": "Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 378,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 35,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 38,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 19,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "artifact c225a98bd3c2"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 55,
+            "baseline_stuff_everything": 1561,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 482,
+          "artifact": {
+            "content_hash": "c225a98bd3c20b501cfe067ba2c7acd99fe314cbbddf4f5aa1dd9af0df362ff7",
+            "filename": "trace-7e2fe186-92c1-4997-9b46-200b24577e9f.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "7e2fe186-92c1-4997-9b46-200b24577e9f",
+          "at": "2026-12-31T04:50:14.663Z",
+          "session_id": "public-demo-session-a",
+          "question": "What does the birdhouse camera idea use?",
+          "answer": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. [N1] Clips would be uploaded over Wi-Fi once a day to save battery. [N1]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N1"
+          ],
+          "reasoning": "Picked the 2 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9998925968859419,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "2d4af825-7a8d-4391-a781-4f956693405b",
+              "text": "Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 378,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 35,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 38,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 19,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 55,
+            "baseline_stuff_everything": 1561,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 482,
+          "artifact": {
+            "content_hash": "c225a98bd3c20b501cfe067ba2c7acd99fe314cbbddf4f5aa1dd9af0df362ff7",
+            "filename": "trace-7e2fe186-92c1-4997-9b46-200b24577e9f.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: What does the birdhouse camera idea use?\nAnswer: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. [N1] Clips would be uploaded over Wi-Fi once a day to save battery. [N1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N1.\n\nNote passages retrieved:\n- [N1] project-ideas / Project ideas > Birdhouse sensors (relevance 1.00)\n\nWhy this answer: Picked the 2 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery. (by answer-writer)\n\nContext sent to the writer: about 55 tokens. Stuffing every note, memory and earlier turn would have sent about 1561.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "488aac20-3d99-46a5-b271-8fa2f38307bf",
+          "at": "2026-12-31T04:50:15.150Z",
+          "question": "What does the birdhouse camera idea use?",
+          "answer": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9999015794895225,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery.",
+                "score": 0.7591843319044042,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 433,
+              "ok": true,
+              "summary": "1 note passages, 2 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 28,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact fdce8fff1066"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 117,
+            "baseline_stuff_everything": 1560,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 400,
+                "tokens_saved": 600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15600
+            }
+          },
+          "latency_ms": 477,
+          "artifact": {
+            "content_hash": "fdce8fff1066e9b2ec939ee231a2cc0fe3e917cdd58ed2f2263aee7dea67b8fe",
+            "filename": "trace-488aac20-3d99-46a5-b271-8fa2f38307bf.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "488aac20-3d99-46a5-b271-8fa2f38307bf",
+          "at": "2026-12-31T04:50:15.150Z",
+          "session_id": "public-demo-session-b",
+          "question": "What does the birdhouse camera idea use?",
+          "answer": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9999015794895225,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery.",
+                "score": 0.7591843319044042,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 433,
+              "ok": true,
+              "summary": "1 note passages, 2 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 28,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 7,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 117,
+            "baseline_stuff_everything": 1560,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 400,
+                "tokens_saved": 600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15600
+            }
+          },
+          "latency_ms": 477,
+          "artifact": {
+            "content_hash": "fdce8fff1066e9b2ec939ee231a2cc0fe3e917cdd58ed2f2263aee7dea67b8fe",
+            "filename": "trace-488aac20-3d99-46a5-b271-8fa2f38307bf.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: What does the birdhouse camera idea use?\nAnswer: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: What does the birdhouse camera idea use? A: The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds. Clips would be uploaded over Wi-Fi once a day to save battery. (saved by answer-writer, score 0.76)\n\nNote passages retrieved:\n- [N1] project-ideas / Project ideas > Birdhouse sensors (relevance 1.00)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 117 tokens. Stuffing every note, memory and earlier turn would have sent about 1560.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "When are smoke alarm batteries tested?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "6bc68b06-13bd-4375-85aa-73e04e9361e5",
+          "at": "2026-12-31T04:50:15.612Z",
+          "question": "When are smoke alarm batteries tested?",
+          "answer": "Smoke alarm batteries are tested on the first day of each month. [N2]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N2"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "2 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N2"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9989197079458518,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              },
+              {
+                "ref": "N2",
+                "title": "home-maintenance / Home maintenance > Smoke alarms",
+                "score": 0.9563604618393865,
+                "excerpt": "Smoke alarm batteries are tested on the first day of each month."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "ab304ec0-f416-4ca7-819b-a071cdf701cf",
+              "text": "Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 291,
+              "ok": true,
+              "summary": "2 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 67,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 71,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact e1e79a025317"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 86,
+            "baseline_stuff_everything": 1615,
+            "meko_reported": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 16000
+            }
+          },
+          "latency_ms": 450,
+          "artifact": {
+            "content_hash": "e1e79a025317437808a49bc92bb825a25d13a1c0ea2f91101d7776b5eb01c009",
+            "filename": "trace-6bc68b06-13bd-4375-85aa-73e04e9361e5.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "6bc68b06-13bd-4375-85aa-73e04e9361e5",
+          "at": "2026-12-31T04:50:15.612Z",
+          "session_id": "public-demo-session-a",
+          "question": "When are smoke alarm batteries tested?",
+          "answer": "Smoke alarm batteries are tested on the first day of each month. [N2]",
+          "answered": true,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [
+            "N2"
+          ],
+          "reasoning": "Picked the 1 sentence(s) from the retrieved context that share the most words with the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "2 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited N2"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "project-ideas / Project ideas > Birdhouse sensors",
+                "score": 0.9989197079458518,
+                "excerpt": "The birdhouse camera idea uses a small solar panel and a motion sensor to photograph visiting birds.\nClips would be uploaded over Wi-Fi once a day to save battery."
+              },
+              {
+                "ref": "N2",
+                "title": "home-maintenance / Home maintenance > Smoke alarms",
+                "score": 0.9563604618393865,
+                "excerpt": "Smoke alarm batteries are tested on the first day of each month."
+              }
+            ],
+            "memories": []
+          },
+          "learned": [
+            {
+              "id": "ab304ec0-f416-4ca7-819b-a071cdf701cf",
+              "text": "Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month.",
+              "kind": "answered-question",
+              "saved_by": "answer-writer"
+            }
+          ],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 291,
+              "ok": true,
+              "summary": "2 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 67,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "memory_add",
+              "agent_id": "answer-writer",
+              "ms": 71,
+              "ok": true,
+              "summary": "saved 1 memory"
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 86,
+            "baseline_stuff_everything": 1615,
+            "meko_reported": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 16000
+            }
+          },
+          "latency_ms": 450,
+          "artifact": {
+            "content_hash": "e1e79a025317437808a49bc92bb825a25d13a1c0ea2f91101d7776b5eb01c009",
+            "filename": "trace-6bc68b06-13bd-4375-85aa-73e04e9361e5.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are smoke alarm batteries tested?\nAnswer: Smoke alarm batteries are tested on the first day of each month. [N2]\n\nHow the agents got there:\n- notes-librarian ran context_search and 2 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and cited N2.\n\nNote passages retrieved:\n- [N1] project-ideas / Project ideas > Birdhouse sensors (relevance 1.00)\n- [N2] home-maintenance / Home maintenance > Smoke alarms (relevance 0.96)\n\nWhy this answer: Picked the 1 sentence(s) from the retrieved context that share the most words with the question.\n\nSaved for next time:\n- Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month. (by answer-writer)\n\nContext sent to the writer: about 86 tokens. Stuffing every note, memory and earlier turn would have sent about 1615.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "6e2df56f-a0dc-4972-a93d-2f338126b0cb",
+          "at": "2026-12-31T04:50:15.861Z",
+          "question": "When are smoke alarm batteries tested?",
+          "answer": "Smoke alarm batteries are tested on the first day of each month. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Smoke alarms",
+                "score": 0.9999057876473489,
+                "excerpt": "Smoke alarm batteries are tested on the first day of each month."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month.",
+                "score": 0.8645891271549506,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 220,
+              "ok": true,
+              "summary": "1 note passages, 4 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 19,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "artifact ff4734038324"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 68,
+            "baseline_stuff_everything": 1614,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 200
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15200
+            }
+          },
+          "latency_ms": 246,
+          "artifact": {
+            "content_hash": "ff4734038324c14f6294556874748004e4668a3a901f3106171ecb6fe939ea05",
+            "filename": "trace-6e2df56f-a0dc-4972-a93d-2f338126b0cb.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "6e2df56f-a0dc-4972-a93d-2f338126b0cb",
+          "at": "2026-12-31T04:50:15.861Z",
+          "session_id": "public-demo-session-b",
+          "question": "When are smoke alarm batteries tested?",
+          "answer": "Smoke alarm batteries are tested on the first day of each month. [M1]",
+          "answered": true,
+          "reused_memory": true,
+          "engine": "extractive",
+          "citations": [
+            "M1"
+          ],
+          "reasoning": "Reused an answer saved in shared memory by an earlier session or another agent.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "1 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "1 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "cited M1"
+            }
+          ],
+          "retrieved": {
+            "notes": [
+              {
+                "ref": "N1",
+                "title": "home-maintenance / Home maintenance > Smoke alarms",
+                "score": 0.9999057876473489,
+                "excerpt": "Smoke alarm batteries are tested on the first day of each month."
+              }
+            ],
+            "memories": [
+              {
+                "ref": "M1",
+                "text": "Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month.",
+                "score": 0.8645891271549506,
+                "saved_by": "answer-writer"
+              }
+            ]
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 220,
+              "ok": true,
+              "summary": "1 note passages, 4 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 19,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 5,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 68,
+            "baseline_stuff_everything": 1614,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 200
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 15200
+            }
+          },
+          "latency_ms": 246,
+          "artifact": {
+            "content_hash": "ff4734038324c14f6294556874748004e4668a3a901f3106171ecb6fe939ea05",
+            "filename": "trace-6e2df56f-a0dc-4972-a93d-2f338126b0cb.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: When are smoke alarm batteries tested?\nAnswer: Smoke alarm batteries are tested on the first day of each month. [M1]\n\nHow the agents got there:\n- notes-librarian ran context_search and 1 relevant note passages.\n- memory-keeper ran memory_search and 1 relevant memories.\n- answer-writer ran extractive and cited M1.\n\nMemories used:\n- [M1] Q: When are smoke alarm batteries tested? A: Smoke alarm batteries are tested on the first day of each month. (saved by answer-writer, score 0.86)\n\nNote passages retrieved:\n- [N1] home-maintenance / Home maintenance > Smoke alarms (relevance 1.00)\n\nWhy this answer: Reused an answer saved in shared memory by an earlier session or another agent.\n\nContext sent to the writer: about 68 tokens. Stuffing every note, memory and earlier turn would have sent about 1614.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    },
+    {
+      "question": "Who won the 1998 World Cup?",
+      "first": {
+        "answer": {
+          "session_id": "public-demo-session-a",
+          "decision_id": "93c54a37-5f57-4dd8-8044-5546872fc948",
+          "at": "2026-12-31T04:50:16.254Z",
+          "question": "Who won the 1998 World Cup?",
+          "answer": "I could not find that in your notes or saved memories.",
+          "answered": false,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [],
+          "reasoning": "No retrieved passage or memory matched enough of the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "0 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "no source cited"
+            }
+          ],
+          "retrieved": {
+            "notes": [],
+            "memories": []
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 334,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 35,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 4,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 2,
+              "ok": true,
+              "summary": "artifact bd1ca756ca27"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 0,
+            "baseline_stuff_everything": 1636,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 384,
+          "artifact": {
+            "content_hash": "bd1ca756ca27cdc83fbcac78d8956d72ebc3c7dcf8a47b4858ddaa9163174642",
+            "filename": "trace-93c54a37-5f57-4dd8-8044-5546872fc948.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "93c54a37-5f57-4dd8-8044-5546872fc948",
+          "at": "2026-12-31T04:50:16.254Z",
+          "session_id": "public-demo-session-a",
+          "question": "Who won the 1998 World Cup?",
+          "answer": "I could not find that in your notes or saved memories.",
+          "answered": false,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [],
+          "reasoning": "No retrieved passage or memory matched enough of the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "0 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "no source cited"
+            }
+          ],
+          "retrieved": {
+            "notes": [],
+            "memories": []
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 334,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 0 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 35,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 4,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 0,
+            "baseline_stuff_everything": 1636,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 17000
+            }
+          },
+          "latency_ms": 384,
+          "artifact": {
+            "content_hash": "bd1ca756ca27cdc83fbcac78d8956d72ebc3c7dcf8a47b4858ddaa9163174642",
+            "filename": "trace-93c54a37-5f57-4dd8-8044-5546872fc948.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: Who won the 1998 World Cup?\nAnswer: I could not find that in your notes or saved memories.\n\nHow the agents got there:\n- notes-librarian ran context_search and 0 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and no source cited.\n\nWhy this answer: No retrieved passage or memory matched enough of the question.\n\nContext sent to the writer: about 0 tokens. Stuffing every note, memory and earlier turn would have sent about 1636.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      },
+      "second": {
+        "answer": {
+          "session_id": "public-demo-session-b",
+          "decision_id": "0074c4d1-5259-4a08-8c3b-8d4b9f9816df",
+          "at": "2026-12-31T04:50:16.800Z",
+          "question": "Who won the 1998 World Cup?",
+          "answer": "I could not find that in your notes or saved memories.",
+          "answered": false,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [],
+          "reasoning": "No retrieved passage or memory matched enough of the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "0 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "no source cited"
+            }
+          ],
+          "retrieved": {
+            "notes": [],
+            "memories": []
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 471,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 58,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "accepted"
+            },
+            {
+              "tool": "artifact_put",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "artifact 0ba4e429dc7b"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 0,
+            "baseline_stuff_everything": 1635,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 16000
+            }
+          },
+          "latency_ms": 541,
+          "artifact": {
+            "content_hash": "0ba4e429dc7baf85ae9a99ff6551ba156ae85a7351483148ea8dccf521912447",
+            "filename": "trace-0074c4d1-5259-4a08-8c3b-8d4b9f9816df.json"
+          }
+        },
+        "explanation": {
+          "decision_id": "0074c4d1-5259-4a08-8c3b-8d4b9f9816df",
+          "at": "2026-12-31T04:50:16.800Z",
+          "session_id": "public-demo-session-b",
+          "question": "Who won the 1998 World Cup?",
+          "answer": "I could not find that in your notes or saved memories.",
+          "answered": false,
+          "reused_memory": false,
+          "engine": "extractive",
+          "citations": [],
+          "reasoning": "No retrieved passage or memory matched enough of the question.",
+          "steps": [
+            {
+              "agent": "notes-librarian",
+              "action": "context_search",
+              "found": "0 relevant note passages"
+            },
+            {
+              "agent": "memory-keeper",
+              "action": "memory_search",
+              "found": "0 relevant memories"
+            },
+            {
+              "agent": "answer-writer",
+              "action": "extractive",
+              "found": "no source cited"
+            }
+          ],
+          "retrieved": {
+            "notes": [],
+            "memories": []
+          },
+          "learned": [],
+          "meko_calls": [
+            {
+              "tool": "context_search",
+              "agent_id": "notes-librarian",
+              "ms": 471,
+              "ok": true,
+              "summary": "1 note passages, 0 memories, 1 past turns"
+            },
+            {
+              "tool": "memory_search",
+              "agent_id": "memory-keeper",
+              "ms": 58,
+              "ok": true,
+              "summary": ""
+            },
+            {
+              "tool": "conversation_add_message",
+              "agent_id": "answer-writer",
+              "ms": 3,
+              "ok": true,
+              "summary": "accepted"
+            }
+          ],
+          "tokens": {
+            "context_sent_to_writer": 0,
+            "baseline_stuff_everything": 1635,
+            "meko_reported": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 16000
+            }
+          },
+          "latency_ms": 541,
+          "artifact": {
+            "content_hash": "0ba4e429dc7baf85ae9a99ff6551ba156ae85a7351483148ea8dccf521912447",
+            "filename": "trace-0074c4d1-5259-4a08-8c3b-8d4b9f9816df.json"
+          },
+          "trace_read_from": "meko-artifact",
+          "plain_explanation": "Question: Who won the 1998 World Cup?\nAnswer: I could not find that in your notes or saved memories.\n\nHow the agents got there:\n- notes-librarian ran context_search and 0 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran extractive and no source cited.\n\nWhy this answer: No retrieved passage or memory matched enough of the question.\n\nContext sent to the writer: about 0 tokens. Stuffing every note, memory and earlier turn would have sent about 1635.\nMeko calls: context_search, memory_search, conversation_add_message."
+        }
+      }
+    }
+  ],
+  "remember": {
+    "answer": {
+      "session_id": "public-demo-session-b",
+      "decision_id": "4b1c175a-6c49-46e2-b439-bf1fbc9f6318",
+      "at": "2026-12-31T04:50:17.163Z",
+      "question": "Remember that I like answers that name the note.",
+      "answer": "Remembered: I like answers that name the note.",
+      "answered": true,
+      "reused_memory": false,
+      "engine": "memory_add",
+      "citations": [],
+      "reasoning": "The user asked for this to be remembered, so memory-keeper saved it to shared memory.",
+      "steps": [
+        {
+          "agent": "notes-librarian",
+          "action": "context_search",
+          "found": "0 relevant note passages"
+        },
+        {
+          "agent": "memory-keeper",
+          "action": "memory_search",
+          "found": "0 relevant memories"
+        },
+        {
+          "agent": "answer-writer",
+          "action": "memory_add",
+          "found": "no source cited"
+        }
+      ],
+      "retrieved": {
+        "notes": [],
+        "memories": []
+      },
+      "learned": [
+        {
+          "id": "63c78c94-d9d2-4bbc-91b1-027b01dd6455",
+          "text": "I like answers that name the note.",
+          "kind": "user-request",
+          "saved_by": "memory-keeper"
+        }
+      ],
+      "meko_calls": [
+        {
+          "tool": "context_search",
+          "agent_id": "notes-librarian",
+          "ms": 273,
+          "ok": true,
+          "summary": "1 note passages, 5 memories, 0 past turns"
+        },
+        {
+          "tool": "memory_search",
+          "agent_id": "memory-keeper",
+          "ms": 39,
+          "ok": true,
+          "summary": ""
+        },
+        {
+          "tool": "memory_add",
+          "agent_id": "memory-keeper",
+          "ms": 21,
+          "ok": true,
+          "summary": "saved 1 memory"
+        },
+        {
+          "tool": "conversation_add_message",
+          "agent_id": "answer-writer",
+          "ms": 4,
+          "ok": true,
+          "summary": "accepted"
+        },
+        {
+          "tool": "artifact_put",
+          "agent_id": "answer-writer",
+          "ms": 17,
+          "ok": true,
+          "summary": "artifact ca3019fbf5e1"
+        }
+      ],
+      "tokens": {
+        "context_sent_to_writer": 0,
+        "baseline_stuff_everything": 1668,
+        "meko_reported": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "memory": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 16000
+        }
+      },
+      "latency_ms": 354,
+      "artifact": {
+        "content_hash": "ca3019fbf5e1731d9e3fed0545e54e01202b9c8d6ece48319a1a0eaa3c7696d4",
+        "filename": "trace-4b1c175a-6c49-46e2-b439-bf1fbc9f6318.json"
+      }
+    },
+    "explanation": {
+      "decision_id": "4b1c175a-6c49-46e2-b439-bf1fbc9f6318",
+      "at": "2026-12-31T04:50:17.163Z",
+      "session_id": "public-demo-session-b",
+      "question": "Remember that I like answers that name the note.",
+      "answer": "Remembered: I like answers that name the note.",
+      "answered": true,
+      "reused_memory": false,
+      "engine": "memory_add",
+      "citations": [],
+      "reasoning": "The user asked for this to be remembered, so memory-keeper saved it to shared memory.",
+      "steps": [
+        {
+          "agent": "notes-librarian",
+          "action": "context_search",
+          "found": "0 relevant note passages"
+        },
+        {
+          "agent": "memory-keeper",
+          "action": "memory_search",
+          "found": "0 relevant memories"
+        },
+        {
+          "agent": "answer-writer",
+          "action": "memory_add",
+          "found": "no source cited"
+        }
+      ],
+      "retrieved": {
+        "notes": [],
+        "memories": []
+      },
+      "learned": [
+        {
+          "id": "63c78c94-d9d2-4bbc-91b1-027b01dd6455",
+          "text": "I like answers that name the note.",
+          "kind": "user-request",
+          "saved_by": "memory-keeper"
+        }
+      ],
+      "meko_calls": [
+        {
+          "tool": "context_search",
+          "agent_id": "notes-librarian",
+          "ms": 273,
+          "ok": true,
+          "summary": "1 note passages, 5 memories, 0 past turns"
+        },
+        {
+          "tool": "memory_search",
+          "agent_id": "memory-keeper",
+          "ms": 39,
+          "ok": true,
+          "summary": ""
+        },
+        {
+          "tool": "memory_add",
+          "agent_id": "memory-keeper",
+          "ms": 21,
+          "ok": true,
+          "summary": "saved 1 memory"
+        },
+        {
+          "tool": "conversation_add_message",
+          "agent_id": "answer-writer",
+          "ms": 4,
+          "ok": true,
+          "summary": "accepted"
+        }
+      ],
+      "tokens": {
+        "context_sent_to_writer": 0,
+        "baseline_stuff_everything": 1668,
+        "meko_reported": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "memory": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 16000
+        }
+      },
+      "latency_ms": 354,
+      "artifact": {
+        "content_hash": "ca3019fbf5e1731d9e3fed0545e54e01202b9c8d6ece48319a1a0eaa3c7696d4",
+        "filename": "trace-4b1c175a-6c49-46e2-b439-bf1fbc9f6318.json"
+      },
+      "trace_read_from": "meko-artifact",
+      "plain_explanation": "Question: Remember that I like answers that name the note.\nAnswer: Remembered: I like answers that name the note.\n\nHow the agents got there:\n- notes-librarian ran context_search and 0 relevant note passages.\n- memory-keeper ran memory_search and 0 relevant memories.\n- answer-writer ran memory_add and no source cited.\n\nWhy this answer: The user asked for this to be remembered, so memory-keeper saved it to shared memory.\n\nSaved for next time:\n- I like answers that name the note. (by memory-keeper)\n\nContext sent to the writer: about 0 tokens. Stuffing every note, memory and earlier turn would have sent about 1668.\nMeko calls: context_search, memory_search, memory_add, conversation_add_message."
+    }
+  }
+}

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindMappr Remembers — Interactive demo</title>
+<meta name="description" content="Ask your own notes. Three agents share one Meko datapack, so what one session learns, the next one knows.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23121a3a' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#10152e;--muted:#303653;--blue:#1836a8;--line:#10152e;--paper:#fffdf6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--blue);text-underline-offset:3px;font-weight:650}
+:focus-visible{outline:4px solid #7a1d86;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:10}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.brand{font-weight:850;color:var(--ink);text-decoration:none;font-size:20px}
+.navlinks{display:flex;gap:20px;flex-wrap:wrap;align-items:center;font-size:16px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:64px 0 56px;overflow:hidden}
+.eyebrow{display:inline-block;background:#ffe66d;border:2px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,88px);line-height:.98;letter-spacing:-.055em;margin:22px 0 22px}
+h1 span{display:block;color:var(--blue)}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.03em;margin:0 0 14px}
+h3{margin:0 0 10px;font-size:21px;line-height:1.3}
+.lead{font-size:22px;max-width:650px;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+button,.btn{font:inherit;font-weight:750;border:2px solid var(--ink);border-radius:12px;padding:11px 18px;background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:4px 4px 0 #10152e}
+button:hover,.btn:hover{filter:brightness(.94)}
+button:disabled{cursor:default;background:#ececf0;color:#303653;border-color:#62667a;box-shadow:none}
+.art{position:relative;min-height:370px;display:grid;place-items:center;perspective:900px}
+.orbit{position:absolute;width:340px;height:340px;border:2px dashed #1836a8;border-radius:50%;animation:spin 45s linear infinite}
+.orbit:before{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#ffd83d;border:2px solid #10152e;top:30px;left:30px}
+.orbit.two{width:420px;height:250px;animation-direction:reverse;animation-duration:60s;border-style:solid;border-color:#245b4b}
+.stack{position:relative;display:grid;gap:16px;width:min(100%,330px)}
+.mini{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:16px 20px;box-shadow:7px 8px 0 #10152e;font-weight:750;animation:float 7s ease-in-out infinite}
+.mini small{display:block;font-weight:500;font-size:15px}
+.mini:nth-child(1){background:#fff;transform:rotate(-3deg)}
+.mini:nth-child(3){background:#c9f5dc;margin-left:20px;animation-delay:-2s}
+.mini:nth-child(4){background:#ffe66d;animation-delay:-4s}
+.core{text-align:center;font-weight:850;background:var(--paper);border:2px solid var(--ink);justify-self:center;padding:5px 18px;border-radius:999px}
+section{padding:48px 0;border-top:2px solid var(--ink)}
+.intro{max-width:850px;color:var(--muted);margin-top:0}
+.notice{background:#fff2b8;border:2px solid var(--ink);border-radius:14px;padding:14px 18px;margin:20px 0 26px}
+.demo{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:start}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:24px;min-width:0}
+.questions{display:grid;gap:8px}
+.questions button{text-align:left;font-size:16px;font-weight:600;padding:9px 12px;border-width:1px;border-radius:9px}
+.questions button[aria-pressed=true]{background:#dfe6ff;border:2px solid var(--blue);padding:8px 11px;font-weight:800}
+label{display:block;font-weight:750;margin:12px 0 8px}
+select,input{width:100%;font:inherit;padding:11px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+.badge{display:inline-block;padding:3px 11px;border:1px solid var(--ink);border-radius:999px;background:#dfe6ff;font-weight:800;font-size:15px}
+.badge.memory{background:#c9f5dc}
+.answer{font-size:26px;line-height:1.35;font-weight:750;letter-spacing:-.015em;margin:14px 0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.metric{background:#f6f4ec;border:1px solid #303653;border-radius:12px;padding:12px}
+.metric strong{display:block;font-size:30px;line-height:1.2}
+.metric span{font-size:14px;line-height:1.3;display:block;margin-top:4px}
+ul{padding-left:22px}li{margin:5px 0}
+ol.steps{padding-left:25px}
+details{border-top:2px solid #10152e;margin-top:18px;padding-top:14px}
+summary{cursor:pointer;font-weight:800;color:var(--blue)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f6f4ec;padding:14px;border-radius:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.grid3 p{margin:0}
+.num{display:inline-grid;place-items:center;width:38px;height:38px;border:2px solid var(--ink);border-radius:50%;background:#ffe66d;font-weight:850;margin-bottom:12px}
+.bars{margin:26px 0}
+.barrow{display:grid;grid-template-columns:230px 1fr 110px;gap:14px;align-items:center;margin:14px 0;font-weight:700}
+.track{background:#fff;border:2px solid var(--ink);border-radius:8px;height:32px;overflow:hidden}
+.fill{height:100%;background:#303653}
+.fill.meko{background:var(--blue)}
+.tablewrap{overflow-x:auto;background:#fff;border:2px solid var(--ink);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #555b73;vertical-align:top}
+th{background:#dfe6ff}
+tr:last-child td{border-bottom:0}
+video{width:100%;display:block;border:2px solid var(--ink);border-radius:18px;background:#000;margin-top:22px}
+footer{padding:30px 0 50px;border-top:2px solid var(--ink)}
+.enter{animation:enter .55s cubic-bezier(.2,.8,.2,1) both}
+.hero>div:first-child{animation:enter 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+body.still *,body.still *::before{animation:none!important;transition:none!important}
+body.still{scroll-behavior:auto}
+small.motion{font-size:14px}
+@media(max-width:800px){
+.wrap{padding:0 16px}.hero{grid-template-columns:1fr;padding:36px 0 30px}
+.art{min-height:330px}.orbit{width:300px;height:300px}.orbit.two{display:none}
+.stack{justify-self:center;width:90%}.demo{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}
+.card{padding:18px}.metrics{grid-template-columns:1fr 1fr}.metric strong{font-size:26px}
+.barrow{grid-template-columns:1fr auto}.barrow .track{grid-column:1/-1;grid-row:2}
+section{padding:36px 0}.lead{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){html,body{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media(supports(animation-timeline:view())) and (prefers-reduced-motion:no-preference){
+body:not(.still) main>section>.wrap{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+body:not(.still) .fill{transform-origin:left center;animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+@keyframes reveal{from{opacity:.0;transform:translateY(35px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(.05)}to{transform:scaleX(1)}}
+.hero{background:radial-gradient(ellipse at 85% 30%,#fff1b5 0,transparent 55%)}
+</style>
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="wrap">
+<nav aria-label="Main">
+<a class="brand" href="#top">MindMappr Remembers</a>
+<div class="navlinks"><a href="#demo">Try it</a><a href="#results">Results</a><a href="#video">Video</a><a href="https://github.com/midnghtsapphire/mindmappr-remembers">Source code</a><button id="motion" type="button" aria-pressed="false" style="padding:5px 10px;font-size:14px">Pause motion</button></div>
+</nav>
+<div class="hero" id="top">
+<div>
+<span class="eyebrow">ContextCon: Remember Everything</span>
+<h1>Your notes.<br><span>Remembered.</span></h1>
+<p class="lead">Ask your own notes a question. Three agents share one Meko datapack, so what one session learns, the next one knows.</p>
+<div class="actions"><a class="btn primary" href="#demo">Try the demo</a><a class="btn" href="presentation/mindmappr-remembers-contextcon.pdf">Read the presentation</a></div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="orbit"></div><div class="orbit two"></div>
+<div class="stack">
+<div class="mini">notes-librarian<small>Finds the relevant notes</small></div>
+<div class="core">One shared Meko datapack</div>
+<div class="mini">memory-keeper<small>Recalls earlier sessions</small></div>
+<div class="mini">answer-writer<small>Answers and cites its sources</small></div>
+</div>
+</div>
+</div>
+</header>
+<main>
+<section id="demo"><div class="wrap">
+<h2>Ask once. Remember next time.</h2>
+<p class="intro">Choose a question, see the answer, then ask again in a new session.</p>
+<p class="notice"><strong>Recorded interactive demo.</strong> These answers and explanations were captured on December 30, 2026 from MindMappr Remembers running on local open-source Meko with fictional sample notes. This page replays those recordings; it is not connected to a live Meko server. To use your own notes, <a href="#run">run the full app</a>.</p>
+<div class="demo">
+<div class="card">
+<h3>Questions</h3>
+<form id="searchform">
+<label for="query" style="margin-top:0">Search the recorded questions</label>
+<input id="query" type="search" autocomplete="off" placeholder="Try dogs, compost, or printer" aria-describedby="searchhelp">
+<p id="searchhelp" style="font-size:15px;margin:8px 0 14px">Press Enter to open the best match.</p>
+</form>
+<div class="questions" id="questions"></div>
+<p id="searchmsg" role="status" style="margin:10px 0 0;font-size:15px"></p>
+<div style="margin-top:20px;border-top:2px solid #10152e;padding-top:18px"><button type="button" id="remember">Remember a preference</button></div>
+</div>
+<div class="card" id="result" aria-live="polite"></div>
+</div>
+<noscript><p>Enable JavaScript to explore the recorded answers, or <a href="demo/recorded.json">read the recorded demo data</a>.</p></noscript>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>Three agents. One shared memory.</h2>
+<p class="intro">Meko stores the notes, shared memories, conversation history and decision traces.</p>
+<div class="grid3">
+<div class="card"><span class="num">1</span><h3>notes-librarian</h3><p>Uses <code>context_search</code> to find relevant passages, memories and past conversations.</p></div>
+<div class="card"><span class="num">2</span><h3>memory-keeper</h3><p>Uses <code>memory_search</code> to recall answers, preferences and corrections from earlier sessions.</p></div>
+<div class="card"><span class="num">3</span><h3>answer-writer</h3><p>Answers from the retrieved context, cites notes and memories, and saves new answers for later.</p></div>
+</div>
+<h3 style="margin-top:36px">Saved in this browser replay</h3>
+<div class="card"><ul id="memories" style="margin:0"></ul><p id="nomemory" style="margin:0">Ask a question to see what it saves.</p></div>
+<details class="card"><summary>Read the six sample notes</summary><div id="notes"></div></details>
+</div></section>
+
+<section id="results"><div class="wrap">
+<h2>92.3% fewer context tokens.</h2>
+<p class="intro">In a 12-run benchmark on the sample notes, all 12 answers contained the expected fact.</p>
+<div class="bars">
+<div class="barrow"><span>Everything in the prompt</span><div class="track"><div class="fill" style="width:100%"></div></div><span>869 tokens</span></div>
+<div class="barrow"><span>With Meko</span><div class="track"><div class="fill meko" style="width:7.71%"></div></div><span>67 tokens</span></div>
+</div>
+<p class="intro">Average context per question. Across 12 runs, the total was 804 context tokens with Meko versus 10,432 for the baseline. The benchmark covered 8 questions, 4 of them repeated in a new session. Tokens are estimated as characters divided by 4. The Meko count is the retrieved context handed to the answer writer; the baseline includes every sample note, every saved memory and the session history. This comparison measures writer context, not all retrieval traffic.</p>
+<div class="tablewrap"><table>
+<caption style="text-align:left;padding:12px 14px;font-weight:800">Benchmark recorded December 28, 2026 (Mountain Time)</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Question</th><th scope="col">With Meko</th><th scope="col">Baseline</th><th scope="col">Expected fact</th></tr></thead>
+<tbody id="bench"></tbody>
+</table></div>
+<p><a href="https://github.com/midnghtsapphire/mindmappr-remembers/blob/main/docs/benchmark-results.md">Full benchmark and latency measurements</a></p>
+</div></section>
+
+<section id="video"><div class="wrap">
+<h2>Watch the walkthrough</h2>
+<p class="intro">A 3-minute, 42-second narrated video with captions.</p>
+<video controls preload="metadata" poster="demo/poster.jpg">
+<source src="demo/mindmappr-remembers-demo.mp4" type="video/mp4">
+Your browser cannot play this video. <a href="demo/mindmappr-remembers-demo.mp4">Download the demo video</a>.
+</video>
+<p><a href="demo/mindmappr-remembers-demo.srt">Download captions</a> · <a href="demo/mindmappr-remembers-demo.mp4">Open video file</a></p>
+<details><summary>Read the video transcript</summary><div id="transcript"></div></details>
+</div></section>
+
+<section id="run"><div class="wrap">
+<h2>Run it with your own notes</h2>
+<p class="intro">Requires Node.js 20 or newer and Meko. No npm dependencies or model API key are needed for the default extractive writer.</p>
+<pre><code>meko start
+npm run seed
+npm start</code></pre>
+<p>Open <code>http://127.0.0.1:4180</code>. The same app supports Meko Cloud on YugabyteDB.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/midnghtsapphire/mindmappr-remembers#setup-and-run">Setup instructions</a><a class="btn" href="https://github.com/midnghtsapphire/mindmappr-remembers/blob/main/docs/ARCHITECTURE.md">Architecture</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">MindMappr Remembers by Audrey Evans · MIT license<div style="margin-top:16px;font-size:16px">
+<p><strong>Open-source credits:</strong> Meko by YugabyteDB (Apache License 2.0), used as the context layer over the Model Context Protocol. The video narration was generated with Piper and the LJ Speech voice.</p>
+<p><strong>AI helped:</strong> AI assistance was used to develop the application, prepare this demo page and its documentation, and generate the video narration.</p>
+</div></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+let data=null,current=0;
+const saved=new Map();
+function rememberItems(d){
+ for(const l of d.learned||[])saved.set(l.text,l);
+ renderMemory();
+}
+function renderMemory(){
+ $("memories").replaceChildren();
+ $("nomemory").hidden=saved.size>0;
+ for(const l of saved.values()) $("memories").append(el("li",l.text+" (saved by "+l.saved_by+")"));
+}
+function sources(d){
+ const box=el("div");
+ const notes=d.retrieved?.notes||[],mems=d.retrieved?.memories||[];
+ if(notes.length||mems.length){
+  box.append(el("h3","Sources"));
+  const ul=el("ul");
+  for(const n of notes)ul.append(el("li","["+n.ref+"] "+n.title+(n.score!==null&&n.score!==undefined?" — relevance "+Number(n.score).toFixed(2):"")+": "+(n.excerpt||"")));
+  for(const m of mems)ul.append(el("li","["+m.ref+"] "+m.text+" (saved by "+(m.saved_by||"unknown")+")"));
+  box.append(ul);
+ }
+ return box;
+}
+function show(record,kind){
+ const d=record.answer, ex=record.explanation;
+ const root=$("result");root.replaceChildren();
+ const inner=el("div",undefined,"enter");root.append(inner);
+ const status=kind==="remember"?"Preference saved":!d.answered?"Not found":d.reused_memory?"Reused from shared memory":"Answered from notes";
+ inner.append(el("span",status,"badge"+(d.reused_memory||kind==="remember"?" memory":"")));
+ const q=el("h3",d.question);q.style.marginTop="14px";inner.append(q);
+ inner.append(el("p",kind==="second"?"Second session":kind==="remember"?"Preference request":"First session"));
+ inner.append(el("div",d.answer,"answer"));
+ const actions=el("div",undefined,"actions");actions.style.margin="18px 0";
+ if(kind==="first"){const b=el("button","Ask again in a new session","primary");b.type="button";b.id="repeat";b.onclick=()=>choose(current,"second",true);actions.append(b)}
+ if(kind==="second"){const b=el("button","Back to the first session");b.type="button";b.onclick=()=>choose(current,"first",true);actions.append(b)}
+ if(actions.childNodes.length)inner.append(actions);
+ const metrics=el("div",undefined,"metrics");
+ for(const [v,t] of [[d.tokens.context_sent_to_writer,"Context tokens sent to writer"],[d.tokens.baseline_stuff_everything,"Baseline context tokens"],[d.latency_ms+" ms","Recorded response time"]]){
+  const m=el("div",undefined,"metric");m.append(el("strong",String(v)),el("span",t));metrics.append(m);
+ }
+ inner.append(metrics,sources(d));
+ inner.append(el("h3","Agent steps"));
+ const ol=el("ol",undefined,"steps");
+ for(const s of d.steps)ol.append(el("li",s.agent+": "+s.action+" — "+s.found));
+ inner.append(ol);
+ const why=el("details");why.append(el("summary","Why this answer?"));
+ why.append(el("p","Read back from the decision trace stored as a Meko artifact."));
+ why.append(el("pre",ex.plain_explanation));
+ const calls=el("details");calls.append(el("summary","Meko calls ("+d.meko_calls.length+")"));
+ const ul=el("ul");for(const c of d.meko_calls)ul.append(el("li",c.tool+" — "+c.ms+" ms"+(c.summary?" — "+c.summary:"")));
+ calls.append(ul);
+ if(d.artifact?.content_hash)calls.append(el("pre","Artifact SHA-256: "+d.artifact.content_hash));
+ inner.append(why,calls);
+ rememberItems(d);
+}
+function choose(i,kind="first",focus=false){
+ current=i;
+ [...$("questions").children].forEach((b,j)=>b.setAttribute("aria-pressed",String(j===i)));
+ const e=data.entries[i];show(kind==="second"?e.second:e.first,kind);
+ if(focus){const target=$("repeat")||$("result").querySelector("button");if(target)target.focus({preventScroll:true});}
+}
+function normalize(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(Boolean)}
+function filter(){
+ const q=$("query").value.trim();
+ const stop=new Set(["the","a","an","is","are","when","what","how","do","does","my","i","of","to"]);
+ const terms=normalize(q).filter(w=>!stop.has(w));
+ const scored=data.entries.map((e,i)=>{
+  const hay=(e.question+" "+e.first.answer.answer).toLowerCase();
+  let score=0;
+  for(const t of terms){if(e.question.toLowerCase().includes(t))score+=3;else if(hay.includes(t))score+=1;}
+  if(e.question.toLowerCase()===q.toLowerCase())score+=100;
+  return {i,score};
+ });
+ [...$("questions").children].forEach((b,i)=>b.hidden=Boolean(q)&&scored[i].score===0);
+ const matches=scored.filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
+ $("searchmsg").textContent=q?(matches.length?matches.length+" matching recorded question(s).":"No recorded question matches. Try another word, or run the full app to ask your own questions."):"";
+ return matches;
+}
+async function init(){
+ try{
+  const [r,b]=await Promise.all([fetch("demo/recorded.json"),fetch("benchmark-results.json")]);
+  if(!r.ok||!b.ok)throw new Error("Demo data could not be loaded.");
+  data=await r.json();const bench=await b.json();
+  data.entries.forEach((e,i)=>{const btn=el("button",e.question);btn.type="button";btn.setAttribute("aria-pressed","false");btn.onclick=()=>choose(i);$("questions").append(btn)});
+  for(const n of data.notes){const pre=el("pre",n.text);$("notes").append(el("h3",n.filename),pre)}
+  for(const row of bench.rows||[]){
+   const tr=el("tr");
+   for(const v of [row.run,row.question,row.meko_context_tokens??row.context_tokens??row.meko_tokens,row.baseline_context_tokens,row.correct?"Yes":"No"])tr.append(el("td",String(v??"—")));
+   $("bench").append(tr);
+  }
+  $("query").addEventListener("input",filter);
+  $("searchform").addEventListener("submit",ev=>{ev.preventDefault();const m=filter();if(m.length)choose(m[0].i)});
+  $("remember").onclick=()=>{[...$("questions").children].forEach(b=>b.setAttribute("aria-pressed","false"));show(data.remember,"remember")};
+  choose(0);
+  const tr=await fetch("demo/transcript.json");if(tr.ok)for(const p of await tr.json())$("transcript").append(el("p",p));
+ }catch(err){$("result").textContent=err.message+" Please reload the page."}
+}
+$("motion").onclick=()=>{const still=document.body.classList.toggle("still");$("motion").setAttribute("aria-pressed",String(still));$("motion").textContent=still?"Resume motion":"Pause motion"};
+init();
+</script>
+</body>
+</html>
