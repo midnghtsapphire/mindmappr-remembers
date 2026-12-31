@@ -42,3 +42,11 @@ Append-only record of changes to this repository.
 - How: Shortened each narration section and generated a separate HeyGen clip for each section in Audrey Evans's voice. Checked each clip with speech recognition before editing. Included every complete clip, added silence after each section, and used 0.6-second video and audio crossfades only during silence. Held the final card for 3 seconds after the last word and faded out the audio and video.
 - Verified: Duration 88.47 seconds. Full decode succeeded. Checked frames and audio at every transition and during the final 10 seconds.
 - Files: docs/demo/mindmappr-remembers-demo-audrey-voice-v2.mp4, docs/demo/mindmappr-remembers-demo-audrey-voice-v2.srt, docs/demo/mindmappr-remembers-demo-audrey-voice-v2.script.md, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 08:56 MT - Demo video v3 with presenter
+
+- What: Added docs/demo/mindmappr-remembers-demo-audrey-voice-v3.mp4 (89.30 seconds, 1920x1080). A copy is also saved next to the previous contest cut as contextcon-demo-final-audrey-voice-v3.mp4.
+- Why: Audrey Evans asked for the contest videos to have more bang and to put her on camera, using her HeyGen avatar.
+- How: Used one HeyGen avatar video of her digital twin, lip-synced to the previous version's narration audio, with an energetic gesture setting. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the demo. Scaled the demo picture to the left so the picture-in-picture frame sits in a side margin and does not cover slide text. Added a music bed with impact hits at the silent section changes, and kept the previous narration, timing and crossfades unchanged. Extended the ending so it holds for 3 seconds after the last word before the fade.
+- Verified: Full decode succeeded. The audio waveform matches the previous version (correlation about 0.985). Speech recognition by section recovered the script lines, including the closing "Try MindMappr Remembers with your own notes." The last word ends near 85.5 seconds, the hold lasts about 3 seconds, and the fade follows. Checked intro, demo and ending frames.
+- Files: docs/demo/mindmappr-remembers-demo-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
