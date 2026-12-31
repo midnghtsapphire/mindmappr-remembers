@@ -23,3 +23,7 @@ All notable changes to this project are recorded here.
 - Static interactive demo for GitHub Pages, replaying recorded Meko answers, new-session memory reuse and decision explanations.
 - Narrated 3-minute 42-second demo video with burned-in captions, caption file and transcript.
 - Final contest submission text and links from the README.
+
+## 2026-12-30
+
+- Added a demo video with narration in Audrey Evans's voice (`docs/demo/mindmappr-remembers-demo-audrey-voice.mp4`) and synchronized captions. The original video is unchanged.

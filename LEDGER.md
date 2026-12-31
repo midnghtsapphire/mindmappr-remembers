@@ -25,3 +25,12 @@ Append-only record of changes to this repository.
 - Hosting: GitHub Pages, publishing the `docs/` folder of `main`, at https://midnghtsapphire.github.io/mindmappr-remembers/. No paid service or Git LFS.
 - Verified: `npm test`: 7 of 7 passed. Video: 222 seconds, 1920x1080, H.264 video and AAC audio. Checked rendered caption frames.
 - Files: docs/index.html, docs/.nojekyll, docs/demo/, docs/SUBMISSION.md, README.md, Library/README.md, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-30 - Add demo video narrated by Audrey Evans
+
+- Time: 2026-12-30 22:39 MT.
+- What: Added `docs/demo/mindmappr-remembers-demo-audrey-voice.mp4` and `docs/demo/mindmappr-remembers-demo-audrey-voice.srt`.
+- Why: Audrey Evans requested narration using her own voice on HeyGen.
+- How: Generated narration from the existing demo narration with Audrey Evans's HeyGen voice clone and combined it with the video using FFmpeg. Preserved the original video timing and reburned the same captions in the existing caption band, timed to the new narration. The original `docs/demo/mindmappr-remembers-demo.mp4` remains unchanged.
+- Verified: 222.00 seconds, under the contest limit of 5 minutes. Full video decoded successfully; checked audio and video streams and compared frames. No additional purchase or Git LFS was used.
+- Files: docs/demo/mindmappr-remembers-demo-audrey-voice.mp4, docs/demo/mindmappr-remembers-demo-audrey-voice.srt, CHANGELOG.md, LEDGER.md.
