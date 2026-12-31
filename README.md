@@ -6,6 +6,12 @@ Built for **ContextCon: Remember Everything**, the YugabyteDB / Meko hackathon o
 
 MindMappr is a notes-and-assistant app. This project takes its "answer from your own notes" idea and gives it shared, persistent memory on Meko.
 
+## Hosted demo and submission
+
+- [Interactive demo](https://midnghtsapphire.github.io/mindmappr-remembers/): replays recorded answers and decision traces from local Meko using fictional sample notes.
+- [Narrated demo video](https://midnghtsapphire.github.io/mindmappr-remembers/demo/mindmappr-remembers-demo.mp4): 3 minutes 42 seconds, with captions.
+- [Submission text](docs/SUBMISSION.md)
+
 ## What it does
 
 1. **notes-librarian** runs Meko `context_search` to pull only the note passages, memories and past turns that bear on the question.

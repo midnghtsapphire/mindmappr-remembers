@@ -16,3 +16,10 @@ All notable changes to this project are recorded here.
 
 ### Added
 - Presentation for the hackathon submission: `docs/presentation/mindmappr-remembers-contextcon.pptx` and a PDF copy.
+
+## [1.1.0] - 2026-12-30
+
+### Added
+- Static interactive demo for GitHub Pages, replaying recorded Meko answers, new-session memory reuse and decision explanations.
+- Narrated 3-minute 42-second demo video with burned-in captions, caption file and transcript.
+- Final contest submission text and links from the README.

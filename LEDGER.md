@@ -16,3 +16,12 @@ Append-only record of changes to this repository.
 - Why: The ContextCon submission guide asks for a project presentation explaining the solution, approach and implementation.
 - Verified: Converted to PDF and checked the slide images; fixed one slide where the screenshot covered the text.
 - Files: docs/presentation/mindmappr-remembers-contextcon.pptx, docs/presentation/mindmappr-remembers-contextcon.pdf, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-30 - Add hosted demo, narrated video and final submission text
+
+- What: Added a static interactive demo at `docs/index.html`, recorded interactions in `docs/demo/recorded.json`, a narrated captioned video, captions, transcript, poster and final submission text. Added links to the README and sources to Library/README.md.
+- Why: ContextCon requires a recorded demo under 5 minutes and accepts a demo link. The existing video was silent. Official page rechecked 2026-12-30: https://www.hackerearth.com/lp/challenges/contextcon.
+- How: Captured 10 questions in a first and a second session, plus one preference request, using a separate local Meko datapack with the fictional sample notes. The hosted page clearly states that it replays recordings. Generated free local narration with Piper. Captions are white text on a separate solid black band below the original video, preserving all original screen content.
+- Hosting: GitHub Pages, publishing the `docs/` folder of `main`, at https://midnghtsapphire.github.io/mindmappr-remembers/. No paid service or Git LFS.
+- Verified: `npm test`: 7 of 7 passed. Video: 222 seconds, 1920x1080, H.264 video and AAC audio. Checked rendered caption frames.
+- Files: docs/index.html, docs/.nojekyll, docs/demo/, docs/SUBMISSION.md, README.md, Library/README.md, CHANGELOG.md, LEDGER.md.

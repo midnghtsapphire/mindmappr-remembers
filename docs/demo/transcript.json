@@ -1,0 +1,14 @@
+[
+  "MindMappr Remembers is a notes assistant that answers from your own notes and remembers what it worked out. It's built on Meko for ContextCon.",
+  "A notes assistant usually forgets between sessions. The next session works the same answer out again, often by stuffing every note into the prompt, and there's no easy way to see why an answer was given.",
+  "Here, three agents share one Meko datapack. The notes librarian searches notes, memory and past conversations. The memory keeper recalls answers and preferences saved earlier. The answer writer uses only that retrieved slice, cites its sources, and saves new answers back to shared memory.",
+  "This is the app. It runs on local Meko, with no model API key needed. The sample notes are loaded into the Meko knowledge base.",
+  "I ask when the dogs are walked. The librarian finds the dog care note, and the writer answers: a long walk at 7 am and a shorter walk after dinner, citing the note. That answer is saved to shared memory.",
+  "Now I start a brand-new session and ask the same question. The answer comes back cited from memory, marked as reused. The new session didn't have to work it out again.",
+  "The \"Why this answer?\" panel reads the decision trace back from Meko, where it's stored as an artifact. It shows each agent's step, the memory used and which agent saved it, the note retrieved with its relevance score, and the tokens used.",
+  "I can also say: remember that I like answers that name the note. That's saved as a memory every agent and session can use.",
+  "Meko holds everything: the datapack, the notes in the knowledge base, shared memory, conversation history, and the decision traces as artifacts.",
+  "In twelve runs, the context sent to the writer averaged 67 tokens with Meko, against 869 for stuffing every note, memory and earlier turn. That's 92.3 percent fewer context tokens, and all twelve answers contained the expected fact.",
+  "The audit report lists every decision with its sources, memory reuse, Meko calls and token counts.",
+  "The code is public, with setup instructions, and runs on local Meko or Meko Cloud on YugabyteDB. MindMappr Remembers: ask your notes, and let the agents remember."
+]

@@ -1,0 +1,157 @@
+1
+00:00:00,400 --> 00:00:03,411
+MindMappr Remembers is a notes assistant
+
+2
+00:00:04,100 --> 00:00:07,831
+that answers from your own notes and remembers what it worked out.
+
+3
+00:00:08,740 --> 00:00:11,171
+It's built on Meko for ContextCon.
+
+4
+00:00:12,400 --> 00:00:15,852
+A notes assistant usually forgets between sessions.
+
+5
+00:00:16,762 --> 00:00:19,587
+The next session works the same answer out again,
+
+6
+00:00:20,277 --> 00:00:22,905
+often by stuffing every note into the prompt,
+
+7
+00:00:23,595 --> 00:00:26,943
+and there's no easy way to see why an answer was given.
+
+8
+00:00:30,400 --> 00:00:33,899
+Here, three agents share one Meko datapack.
+
+9
+00:00:34,550 --> 00:00:38,710
+The notes librarian searches notes, memory and past conversations.
+
+10
+00:00:39,362 --> 00:00:43,139
+The memory keeper recalls answers and preferences saved earlier.
+
+11
+00:00:43,791 --> 00:00:48,276
+The answer writer uses only that retrieved slice, cites its sources,
+
+12
+00:00:48,708 --> 00:00:51,428
+and saves new answers back to shared memory.
+
+13
+00:00:52,400 --> 00:00:53,669
+This is the app.
+
+14
+00:00:54,482 --> 00:00:59,037
+It runs on local Meko, with no model API key needed.
+
+15
+00:00:59,850 --> 00:01:03,267
+The sample notes are loaded into the Meko knowledge base.
+
+16
+00:01:04,400 --> 00:01:06,517
+I ask when the dogs are walked.
+
+17
+00:01:07,427 --> 00:01:11,668
+The librarian finds the dog care note, and the writer answers:
+
+18
+00:01:12,358 --> 00:01:17,657
+a long walk at 7 am and a shorter walk after dinner, citing the note.
+
+19
+00:01:18,567 --> 00:01:20,858
+That answer is saved to shared memory.
+
+20
+00:01:26,400 --> 00:01:29,933
+Now I start a brand-new session and ask the same question.
+
+21
+00:01:30,843 --> 00:01:34,864
+The answer comes back cited from memory, marked as reused.
+
+22
+00:01:35,774 --> 00:01:38,321
+The new session didn't have to work it out again.
+
+23
+00:01:48,400 --> 00:01:52,642
+The "Why this answer?" panel reads the decision trace back from Meko,
+
+24
+00:01:53,332 --> 00:01:55,472
+where it's stored as an artifact.
+
+25
+00:01:56,382 --> 00:02:01,227
+It shows each agent's step, the memory used and which agent saved it,
+
+26
+00:02:01,917 --> 00:02:05,973
+the note retrieved with its relevance score, and the tokens used.
+
+27
+00:02:10,400 --> 00:02:14,351
+I can also say: remember that I like answers that name the note.
+
+28
+00:02:15,261 --> 00:02:18,876
+That's saved as a memory every agent and session can use.
+
+29
+00:02:24,400 --> 00:02:28,897
+Meko holds everything: the datapack, the notes in the knowledge base,
+
+30
+00:02:29,587 --> 00:02:34,490
+shared memory, conversation history,
+and the decision traces as artifacts.
+
+31
+00:02:38,400 --> 00:02:44,116
+In twelve runs, the context sent to the
+writer averaged 67 tokens with Meko,
+
+32
+00:02:44,801 --> 00:02:50,123
+against 869 for stuffing every note, memory and earlier turn.
+
+33
+00:02:51,028 --> 00:02:54,654
+That's 92.3 percent fewer context tokens,
+
+34
+00:02:55,340 --> 00:02:59,175
+and all twelve answers contained the expected fact.
+
+35
+00:03:00,400 --> 00:03:03,051
+The audit report lists every decision
+
+36
+00:03:03,741 --> 00:03:07,913
+with its sources, memory reuse, Meko calls and token counts.
+
+37
+00:03:18,400 --> 00:03:21,039
+The code is public, with setup instructions,
+
+38
+00:03:21,729 --> 00:03:25,530
+and runs on local Meko or Meko Cloud on YugabyteDB.
+
+39
+00:03:26,440 --> 00:03:31,227
+MindMappr Remembers: ask your notes, and let the agents remember.
