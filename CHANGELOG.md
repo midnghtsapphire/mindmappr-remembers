@@ -35,3 +35,7 @@ All notable changes to this project are recorded here.
 ## 2026-12-31 — Demo video v3 with presenter
 
 - Added docs/demo/mindmappr-remembers-demo-audrey-voice-v3.mp4, a punchier cut of the ContextCon demo. Audrey Evans appears on camera through her own HeyGen digital twin avatar, full-frame for the intro and the ending and in a rounded picture-in-picture frame during the demo. The demo slides are scaled slightly so the picture-in-picture frame does not cover slide text. It adds bold high-contrast titles and a music bed with impact hits at the silent section changes, and keeps the short narration in her voice from the previous version. The ending shows "Thanks for watching" and holds for 3 seconds after the last word before the fade. Earlier videos are unchanged.
+
+## 2026-12-31 (ContextCon demo video v4)
+
+- Added docs/demo/mindmappr-remembers-demo-audrey-voice-v4.mp4. It keeps the v3 narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The ending card stays fully visible for about 3 seconds after the last spoken line, then fades. Earlier videos are unchanged.
