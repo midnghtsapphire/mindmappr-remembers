@@ -58,3 +58,11 @@ Append-only record of changes to this repository.
 - How: Generated one HeyGen video of that original photo look, lip-synced to the v3 narration audio in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
 - Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition matched the v3 narration, ending near 85.4 seconds. The closing card, including "Thanks for watching", stays visible until about 88.5 seconds, then fades.
 - Files: docs/demo/mindmappr-remembers-demo-audrey-voice-v4.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 20:40 MT - ContextCon demo v5
+
+- What: Added docs/demo/mindmappr-remembers-demo-audrey-voice-v5.mp4 (72.26 seconds, 1920x1080).
+- Why: Audrey Evans approved the HeyGen look "Audrey podcasting - slim, healthy teeth" for the contest videos.
+- How: Generated one HeyGen video of that look on Avatar 6 Pro, lip-synced to the existing narration audio in her voice clone. Rebuilt the v4 layout with that presenter, then shortened each section join, with 40 ms audio crossfades and short dissolves. Captions and visuals were cut on the same timeline.
+- Verified: Full decode succeeded. Speech recognition matched the script through "Try MindMappr Remembers with your own notes." The ending card, including "Thanks for watching", stays visible for more than 3 seconds before the fade.
+- Files: docs/demo/mindmappr-remembers-demo-audrey-voice-v5.mp4, CHANGELOG.md, LEDGER.md.
